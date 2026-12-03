@@ -21,7 +21,7 @@ async function getPublicRepositories() {
 }
 
 async function renderGitHubStats() {
-  const list = document.getElementById("most-starred-projects");
+  const list = document.getElementById("github-project-directory");
   const badge = document.getElementById("github-total-stars");
   if (!list && !badge) return;
 
@@ -31,7 +31,7 @@ async function renderGitHubStats() {
       ...linkedProjects.map((name) => getGitHubData(`/repos/${name}`).catch(() => null)),
     ]);
     const publicProjects = repositories.flat().filter(
-      (repo) => repo && !repo.private && repo.stargazers_count > 0,
+      (repo) => repo && !repo.private,
     );
     const uniqueProjects = [...new Map(publicProjects.map((repo) => [repo.id, repo])).values()];
     if (badge && repositories.every((repo) => repo !== null)) {
@@ -42,15 +42,33 @@ async function renderGitHubStats() {
     }
     if (!list) return;
 
-    uniqueProjects.sort((a, b) => b.stargazers_count - a.stargazers_count ||
+    uniqueProjects.sort((a, b) => a.name.localeCompare(b.name) ||
       a.full_name.localeCompare(b.full_name));
 
-    const items = uniqueProjects.slice(0, 3).map((repo) => {
-      const item = document.createElement("li");
+    const items = uniqueProjects.map((repo) => {
+      const item = document.createElement("section");
+      const title = document.createElement("h2");
       const link = document.createElement("a");
       link.href = repo.html_url;
       link.textContent = repo.name;
-      item.append(link, ` · ★ ${repo.stargazers_count.toLocaleString("en-US")}`);
+      const stars = document.createElement("img");
+      const count = repo.stargazers_count.toLocaleString("en-US");
+      stars.src = `https://img.shields.io/badge/stars-${encodeURIComponent(count)}-409ba5?logo=github`;
+      stars.alt = `${count} GitHub stars`;
+      stars.loading = "lazy";
+      title.append(link, " ", stars);
+      item.append(title);
+
+      const description = document.createElement("p");
+      if (repo.description?.trim()) {
+        description.textContent = repo.description;
+      } else {
+        const repoLink = document.createElement("a");
+        repoLink.href = repo.html_url;
+        repoLink.textContent = "Project details on GitHub";
+        description.append(repoLink);
+      }
+      item.append(description);
       return item;
     });
     if (items.length) list.replaceChildren(...items);
