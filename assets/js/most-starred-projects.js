@@ -5,6 +5,28 @@ const linkedProjects = [
   "VAST-UVA/dLLM_Reason",
 ];
 
+const readmeDescriptions = {
+  "BDeMo/awesome-vision-language-model": "A curated research guide to vision-language models, covering architectures, training, reasoning, and evaluation.",
+  "BDeMo/distributed-tensorflow": "Examples for running distributed TensorFlow workloads on Kubernetes.",
+  "BDeMo/FedFomo": "Training and evaluation code for personalized federated learning that learns which other clients' models are useful to each participant.",
+  "BDeMo/Gated-Context-Memory-Pub": "Experiment code for query-aware context compression and for detecting when a compressed context may be insufficient.",
+  "BDeMo/gumshoe": "An application profiler that attributes resource use to call stacks and visualizes it in interactive flame graphs.",
+  "BDeMo/halo-theme-icarus": "An adaptation of the Icarus blogging theme for the Halo publishing platform.",
+  "BDeMo/HW_2022ML": "Code for 2022 machine-learning coursework, including model experiments, dimensionality reduction, and result visualization.",
+  "BDeMo/IMP-code": "Experiment code for diagnosing long-context behavior and comparing context selection and compression methods.",
+  "BDeMo/InventoryHut": "A starter repository with no implementation or project details published yet.",
+  "BDeMo/MyUtils-Java": "A personal collection of reusable Java utilities.",
+  "BDeMo/MyUtils-NodeJs": "A personal collection of reusable Node.js utilities.",
+  "BDeMo/networkHelper": "Python utilities for remote connections, including multithreaded connection handling and a shared communication protocol.",
+  "BDeMo/Non-IID-Dataset-Generator-Dirichlet": "Generates uneven client data partitions for federated-learning experiments using a Dirichlet distribution.",
+  "BDeMo/openvpn-1": "A collection of OpenVPN software versions and related download information.",
+  "BDeMo/PI": "A Sichuan University student project exploring speech transcription and text classification with Baidu tools.",
+  "BDeMo/SamGTO": "Trains and inspects strategies for a simplified heads-up limit Texas Hold'em game using counterfactual regret minimization.",
+  "BDeMo/shadowsocks": "A legacy Shadowsocks fork whose README records the removal of the original content.",
+  "BDeMo/supervised_pretraining_GN_WS": "Experimental code for supervised pretraining on molecular data using group normalization and weight standardization.",
+  "YinhanHe123/IAPO": "Implements information-aware reinforcement learning to improve the token efficiency of language-model reasoning.",
+};
+
 async function getGitHubData(path) {
   const response = await fetch(`https://api.github.com${path}`);
   if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
@@ -60,8 +82,9 @@ async function renderGitHubStats() {
       item.append(title);
 
       const description = document.createElement("p");
-      if (repo.description?.trim()) {
-        description.textContent = repo.description;
+      const summary = repo.description?.trim() || readmeDescriptions[repo.full_name];
+      if (summary) {
+        description.textContent = summary;
       } else {
         const repoLink = document.createElement("a");
         repoLink.href = repo.html_url;
