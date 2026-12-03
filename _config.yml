@@ -22,9 +22,10 @@ repository               : "BDeMo/homepage"
 author:
   # Biographic information
   avatar           : "casual.jpg"
+  avatar_label     : "Casual"
   name             : "Mingjia (Samuel Jayden) Shi"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. student at UVA working on efficient AI, multimodal learning, and AI-native efficiency. [Casual]"
+  bio              : "Ph.D. student at UVA working on efficient AI, multimodal learning, and AI-native efficiency."
   location         : "Charlottesville, Virginia"
   employer         : "University of Virginia"
   uri              : "https://www.samjs.online" # URL
