@@ -14,15 +14,6 @@ Welcome! I am Mingjia (Samuel Jayden) Shi (石明佳). You can find my academic 
 
 Still going up! One day the numbers will be so impressive that they won't matter.
 
-<details>
-<summary>Top 3 most-starred projects</summary>
-
-<ol id="most-starred-projects">
-  <li><a href="https://github.com/NUS-HPC-AI-Lab/SpeeD">SpeeD</a> · ★ 189</li>
-  <li><a href="https://github.com/NUS-HPC-AI-Lab/R-MeeTo">R-MeeTo</a> · ★ 39</li>
-  <li><a href="https://github.com/BDeMo/pFedBreD_public">pFedBreD</a> · ★ 9</li>
-</ol>
-</details>
 <script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
 
 <details class="homepage-section" open markdown="1">

@@ -20,9 +20,10 @@ async function getPublicRepositories() {
   }
 }
 
-async function renderMostStarredProjects() {
+async function renderGitHubStats() {
   const list = document.getElementById("most-starred-projects");
-  if (!list) return;
+  const badge = document.getElementById("github-total-stars");
+  if (!list && !badge) return;
 
   try {
     const repositories = await Promise.all([
@@ -33,13 +34,14 @@ async function renderMostStarredProjects() {
       (repo) => repo && !repo.private && repo.stargazers_count > 0,
     );
     const uniqueProjects = [...new Map(publicProjects.map((repo) => [repo.id, repo])).values()];
-    const badge = document.getElementById("github-total-stars");
     if (badge && repositories.every((repo) => repo !== null)) {
       const total = uniqueProjects.reduce((sum, repo) => sum + repo.stargazers_count, 0);
       const label = `${total.toLocaleString("en-US")} stars`;
       badge.alt = `GitHub: ${label}`;
       badge.src = `https://img.shields.io/badge/GitHub-${encodeURIComponent(label)}-409ba5?logo=github`;
     }
+    if (!list) return;
+
     uniqueProjects.sort((a, b) => b.stargazers_count - a.stargazers_count ||
       a.full_name.localeCompare(b.full_name));
 
@@ -57,4 +59,4 @@ async function renderMostStarredProjects() {
   }
 }
 
-renderMostStarredProjects();
+renderGitHubStats();
