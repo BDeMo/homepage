@@ -173,13 +173,8 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 <details class="homepage-section" open markdown="1">
 <summary>⭐ GitHub &amp; Citations</summary>
 
-**Citations:** [View citation count on Google Scholar]({{ site.author.googlescholar }}).
-
-**GitHub contributions · past year**
-
-<a href="https://github.com/BDeMo#year-list-container">
-  <img src="https://ghchart.rshah.org/409ba5/BDeMo" alt="BDeMo’s GitHub contribution activity over the past year" loading="lazy" style="max-width: 100%; height: auto;">
-</a>
+[![GitHub Contributions](https://img.shields.io/badge/GitHub-Contributions-409ba5?logo=github)](https://github.com/BDeMo#year-list-container)
+[![Google Scholar Citations](https://img.shields.io/badge/Google%20Scholar-Citations-4285F4?logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }})
 
 **Most-starred projects**
 
