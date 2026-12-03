@@ -171,26 +171,6 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 </details>
 
 <details class="homepage-section" open markdown="1">
-<summary>⭐ GitHub &amp; Citations</summary>
-
-<table>
-  <thead><tr><th scope="col">Date (UTC)</th><th scope="col">GitHub stars</th><th scope="col">Citations</th></tr></thead>
-  <tbody id="impact-history">
-    {% assign metrics = site.data.impact_history | reverse %}
-    {% for snapshot in metrics %}
-    <tr><td>{{ snapshot.date }}</td><td>{{ snapshot.stars }}</td><td>{{ snapshot.citations | default: '—' }}</td></tr>
-    {% endfor %}
-  </tbody>
-</table>
-<script defer src="{{ '/assets/js/impact-history.js' | relative_url }}"></script>
-
-[GitHub](https://github.com/BDeMo) · [Google Scholar]({{ site.author.googlescholar }})
-
-Still going up! One day the numbers will be so impressive they won't matter.
-
-</details>
-
-<details class="homepage-section" open markdown="1">
 <summary>🛎 Services</summary>
 
 **Selected conference reviewing:** NeurIPS, ICML, and ICLR; CVPR, ICCV, and ECCV; ACL Rolling Review (ARR), serving ACL, EMNLP, NAACL, and other ARR venues; ACM Multimedia; IJCNN, ICPP, ICASSP, ICONIP, etc.
