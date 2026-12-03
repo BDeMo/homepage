@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Mingjia (Samuel Jayden) Shi's Homepage"
+title: "Mingjia (Samuel Jayden) Shi"
 author_profile: true
 redirect_from: 
   - /about/
