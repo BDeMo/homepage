@@ -62,7 +62,7 @@ async function renderGitHubStats() {
       badge.alt = `GitHub: ${label}`;
       badge.src = `https://img.shields.io/badge/GitHub-${encodeURIComponent(label)}-409ba5?logo=github`;
     }
-    if (!list) return;
+    if (!list || repositories.some((repo) => repo === null)) return;
 
     uniqueProjects.sort((a, b) => a.name.localeCompare(b.name) ||
       a.full_name.localeCompare(b.full_name));

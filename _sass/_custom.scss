@@ -161,6 +161,30 @@ body::before {
   background: linear-gradient(90deg, transparent, rgba(125, 211, 252, 0.7), transparent);
 }
 
+#main > .sidebar + .archive {
+  box-sizing: border-box;
+  width: 100%;
+  margin-right: 0;
+  margin-left: 0;
+
+  @media screen and (min-width: $large) {
+    float: right;
+    width: calc(100% - clamp(210px, 16vw, 260px) - clamp(1.5rem, 3vw, 3rem));
+  }
+
+  .list__item {
+    padding-right: 0;
+  }
+}
+
+#github-project-directory h2 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.65rem;
+  overflow-wrap: anywhere;
+}
+
 .page__title,
 .archive > h1 {
   color: #f3f8ff;

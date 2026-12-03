@@ -1,0 +1,667 @@
+[
+  {
+    "slug": "BDeMo/99-problems",
+    "name": "99-problems",
+    "description": "This is an adaptation of the Ninety-Nine Prolog Problems written by Werner Hett."
+  },
+  {
+    "slug": "BDeMo/AdversarialNetsPapers",
+    "name": "AdversarialNetsPapers",
+    "description": "The classical paper list with code about generative adversarial nets"
+  },
+  {
+    "slug": "BDeMo/ALBEF",
+    "name": "ALBEF",
+    "description": "Code for ALBEF: a new vision-language pre-training method"
+  },
+  {
+    "slug": "BDeMo/ANT_diffusion",
+    "name": "ANT_diffusion",
+    "description": "[Neurips 2023] Official pytorch implementation of \"Addressing Negative Transfer in Diffusion Models\""
+  },
+  {
+    "slug": "BDeMo/aoe4-prod-overlay",
+    "name": "aoe4-prod-overlay",
+    "description": "AoE4 production overlay. [Public, Opensource]"
+  },
+  {
+    "slug": "BDeMo/AutoDL-Projects",
+    "name": "AutoDL-Projects",
+    "description": "Automated deep learning algorithms implemented in PyTorch or Tensorflow."
+  },
+  {
+    "slug": "BDeMo/automon",
+    "name": "automon",
+    "description": "Automon combines the power of AOP (AspectJ) with monitoring or logging tools you already use to declaratively monitor your Java code, the JDK, and 3rd party libraries."
+  },
+  {
+    "slug": "BDeMo/awesome-java",
+    "name": "awesome-java",
+    "description": "A curated list of awesome frameworks, libraries and software for the Java programming language."
+  },
+  {
+    "slug": "BDeMo/awesome-knowledge-distillation",
+    "name": "awesome-knowledge-distillation",
+    "description": "Awesome Knowledge Distillation"
+  },
+  {
+    "slug": "BDeMo/awesome-vision-language-model",
+    "name": "awesome-vision-language-model",
+    "description": "A curated research guide to vision-language models, covering architectures, training, reasoning, and evaluation."
+  },
+  {
+    "slug": "BDeMo/BDHomework",
+    "name": "BDHomework",
+    "description": "Tosit大数据实训项目"
+  },
+  {
+    "slug": "BDeMo/bitcoinj",
+    "name": "bitcoinj",
+    "description": "A library for working with Bitcoin"
+  },
+  {
+    "slug": "BDeMo/bootique",
+    "name": "bootique",
+    "description": "Bootique is a minimally opinionated platform for modern runnable Java apps."
+  },
+  {
+    "slug": "BDeMo/bootstrap",
+    "name": "bootstrap",
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
+  },
+  {
+    "slug": "BDeMo/chainer-DCGAN",
+    "name": "chainer-DCGAN",
+    "description": "Chainer implementation of Deep Convolutional Generative Adversarial Network"
+  },
+  {
+    "slug": "BDeMo/chatbot-ui-lite",
+    "name": "chatbot-ui-lite",
+    "description": "A simple chatbot starter kit for OpenAI's chat model using Next.js, TypeScript, and Tailwind CSS."
+  },
+  {
+    "slug": "BDeMo/claude-code-opensource",
+    "name": "claude-code-opensource",
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
+  },
+  {
+    "slug": "BDeMo/crawler4j",
+    "name": "crawler4j",
+    "description": "Open Source Web Crawler for Java"
+  },
+  {
+    "slug": "BDeMo/Dex",
+    "name": "Dex",
+    "description": "Dex : The Data Explorer -- A data visualization tool written in Java/Groovy/JavaFX capable of powerful ETL and publishing web visualizations."
+  },
+  {
+    "slug": "BDeMo/Diff-L2O",
+    "name": "Diff-L2O",
+    "description": "Diffusion model on Learning to Optimization (Diff-L2O), enchancing learning to optimization paradigm with great augmented sample diversity."
+  },
+  {
+    "slug": "BDeMo/distributed-tensorflow",
+    "name": "distributed-tensorflow",
+    "description": "Examples for running distributed TensorFlow workloads on Kubernetes."
+  },
+  {
+    "slug": "BDeMo/ditto",
+    "name": "ditto",
+    "description": "Ditto:  Fair and Robust Federated Learning Through Personalization (ICML '21)"
+  },
+  {
+    "slug": "BDeMo/dLLM_Reason",
+    "name": "dLLM_Reason",
+    "description": "Dive into the reasoning and unmasking Order. Research on dLLM Reasoning."
+  },
+  {
+    "slug": "VAST-UVA/dLLM_Reason",
+    "name": "dLLM_Reason",
+    "description": "Mingjia Shi's working project: unmasking order on diffusion language models."
+  },
+  {
+    "slug": "BDeMo/docker-shadowsocks",
+    "name": "docker-shadowsocks",
+    "description": "shadowsocks Docker image"
+  },
+  {
+    "slug": "BDeMo/DTR",
+    "name": "DTR",
+    "description": "[ICLR 2024] Official pytorch implementation of \"Denoising Task Routing for Diffusion Models\""
+  },
+  {
+    "slug": "BDeMo/element",
+    "name": "element",
+    "description": "A Vue.js 2.0 UI Toolkit for Web"
+  },
+  {
+    "slug": "BDeMo/enas",
+    "name": "enas",
+    "description": "TensorFlow Code for paper \"Efficient Neural Architecture Search via Parameter Sharing\""
+  },
+  {
+    "slug": "BDeMo/ENAS-pytorch",
+    "name": "ENAS-pytorch",
+    "description": "PyTorch implementation of \"Efficient Neural Architecture Search via Parameters Sharing\""
+  },
+  {
+    "slug": "BDeMo/everything-claude-code",
+    "name": "everything-claude-code",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond."
+  },
+  {
+    "slug": "BDeMo/FederatedLearningWithSVRG",
+    "name": "FederatedLearningWithSVRG",
+    "description": "The code in order to implement SVRG on Federated System"
+  },
+  {
+    "slug": "BDeMo/FedFomo",
+    "name": "FedFomo",
+    "description": "Training and evaluation code for personalized federated learning that learns which other clients' models are useful to each participant."
+  },
+  {
+    "slug": "BDeMo/FedPAC",
+    "name": "FedPAC",
+    "description": "Simplified Implementation of FedPAC"
+  },
+  {
+    "slug": "BDeMo/fieldplay",
+    "name": "fieldplay",
+    "description": "A vector field explorer"
+  },
+  {
+    "slug": "BDeMo/flower",
+    "name": "flower",
+    "description": "Flower: A Friendly Federated Learning Framework"
+  },
+  {
+    "slug": "BDeMo/free-programming-books",
+    "name": "free-programming-books",
+    "description": ":books: Freely available programming books"
+  },
+  {
+    "slug": "BDeMo/frp",
+    "name": "frp",
+    "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet."
+  },
+  {
+    "slug": "BDeMo/Gated-Context-Memory-Pub",
+    "name": "Gated-Context-Memory-Pub",
+    "description": "Experiment code for query-aware context compression and for detecting when a compressed context may be insufficient."
+  },
+  {
+    "slug": "BDeMo/generative-models",
+    "name": "generative-models",
+    "description": "Collection of generative models, e.g. GAN, VAE in Pytorch and Tensorflow."
+  },
+  {
+    "slug": "BDeMo/github-cheat-sheet",
+    "name": "github-cheat-sheet",
+    "description": "A list of cool features of Git and GitHub."
+  },
+  {
+    "slug": "BDeMo/GitTest",
+    "name": "GitTest",
+    "description": "For my own learning about git"
+  },
+  {
+    "slug": "BDeMo/gradle",
+    "name": "gradle",
+    "description": "Adaptable, fast automation for all"
+  },
+  {
+    "slug": "BDeMo/gumshoe",
+    "name": "gumshoe",
+    "description": "An application profiler that attributes resource use to call stacks and visualizes it in interactive flame graphs."
+  },
+  {
+    "slug": "BDeMo/halo-theme-icarus",
+    "name": "halo-theme-icarus",
+    "description": "An adaptation of the Icarus blogging theme for the Halo publishing platform."
+  },
+  {
+    "slug": "BDeMo/hibernate-orm",
+    "name": "hibernate-orm",
+    "description": "Hibernate's core Object/Relational Mapping functionality"
+  },
+  {
+    "slug": "BDeMo/hodoku",
+    "name": "hodoku",
+    "description": "branch of Hodoku by hobiwan (https://sourceforge.net/projects/hodoku)"
+  },
+  {
+    "slug": "BDeMo/homepage",
+    "name": "homepage",
+    "description": "My personal homepage"
+  },
+  {
+    "slug": "BDeMo/hugo",
+    "name": "hugo",
+    "description": "A Fast and Flexible Static Site Generator built with love in GoLang."
+  },
+  {
+    "slug": "BDeMo/HW_2022ML",
+    "name": "HW_2022ML",
+    "description": "Code for 2022 machine-learning coursework, including model experiments, dimensionality reduction, and result visualization."
+  },
+  {
+    "slug": "BDeMo/iaf",
+    "name": "iaf",
+    "description": "Code for reproducing key results in the paper \"Improving Variational Inference with Inverse Autoregressive Flow\""
+  },
+  {
+    "slug": "YinhanHe123/IAPO",
+    "name": "IAPO",
+    "description": "Implements information-aware reinforcement learning to improve the token efficiency of language-model reasoning."
+  },
+  {
+    "slug": "BDeMo/IMP-code",
+    "name": "IMP-code",
+    "description": "Experiment code for diagnosing long-context behavior and comparing context selection and compression methods."
+  },
+  {
+    "slug": "BDeMo/InventoryHut",
+    "name": "InventoryHut",
+    "description": "A starter repository with no implementation or project details published yet."
+  },
+  {
+    "slug": "BDeMo/java-sdk",
+    "name": "java-sdk",
+    "description": "百度AI开放平台 Java SDK"
+  },
+  {
+    "slug": "BDeMo/kafka",
+    "name": "kafka",
+    "description": "Mirror of Apache Kafka"
+  },
+  {
+    "slug": "BDeMo/Keep-Learning",
+    "name": "Keep-Learning",
+    "description": "The record of what I‘ve been through."
+  },
+  {
+    "slug": "BDeMo/leakcanary",
+    "name": "leakcanary",
+    "description": "A memory leak detection library for Android and Java."
+  },
+  {
+    "slug": "BDeMo/learned_optimization",
+    "name": "learned_optimization",
+    "description": "cache repo, for baseline in learned optimization from Luke"
+  },
+  {
+    "slug": "BDeMo/LearningNotes",
+    "name": "LearningNotes",
+    "description": "Enjoy Learning."
+  },
+  {
+    "slug": "BDeMo/libsodium",
+    "name": "libsodium",
+    "description": "A modern, portable, easy to use crypto library"
+  },
+  {
+    "slug": "BDeMo/LLaMA-Factory",
+    "name": "LLaMA-Factory",
+    "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)"
+  },
+  {
+    "slug": "BDeMo/loss-landscape",
+    "name": "loss-landscape",
+    "description": "Code for visualizing the loss landscape of neural nets"
+  },
+  {
+    "slug": "BDeMo/Medical4SE",
+    "name": "Medical4SE",
+    "description": "My own classwork with Node and Android."
+  },
+  {
+    "slug": "BDeMo/mfas",
+    "name": "mfas",
+    "description": "Implementation of CVPR 2019 paper \"Mfas: Multimodal fusion architecture search\""
+  },
+  {
+    "slug": "BDeMo/MINE_SSM_Attention",
+    "name": "MINE_SSM_Attention",
+    "description": "Calculate the mutual information between inputs and outputs of SSM and Attention, using MINE."
+  },
+  {
+    "slug": "BDeMo/models",
+    "name": "models",
+    "description": "Models built with TensorFlow"
+  },
+  {
+    "slug": "BDeMo/MPAndroidChart",
+    "name": "MPAndroidChart",
+    "description": "A powerful Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, dragging and animations."
+  },
+  {
+    "slug": "BDeMo/MyUtils-Java",
+    "name": "MyUtils-Java",
+    "description": "A personal collection of reusable Java utilities."
+  },
+  {
+    "slug": "BDeMo/MyUtils-Java-scala",
+    "name": "MyUtils-Java-scala",
+    "description": "in memory of MyUtils-Java"
+  },
+  {
+    "slug": "BDeMo/MyUtils-NodeJs",
+    "name": "MyUtils-NodeJs",
+    "description": "A personal collection of reusable Node.js utilities."
+  },
+  {
+    "slug": "BDeMo/netron",
+    "name": "netron",
+    "description": "Visualizer for neural network, deep learning and machine learning models"
+  },
+  {
+    "slug": "BDeMo/networkHelper",
+    "name": "networkHelper",
+    "description": "Python utilities for remote connections, including multithreaded connection handling and a shared communication protocol."
+  },
+  {
+    "slug": "BDeMo/NIID-Bench",
+    "name": "NIID-Bench",
+    "description": "Federated Learning on Non-IID Data Silos: An Experimental Study (ICDE 2022)"
+  },
+  {
+    "slug": "BDeMo/nips14-ssl",
+    "name": "nips14-ssl",
+    "description": "Code for reproducing results of NIPS 2014 paper \"Semi-Supervised Learning with Deep Generative Models\""
+  },
+  {
+    "slug": "BDeMo/nodejs-sdk",
+    "name": "nodejs-sdk",
+    "description": "百度AI开放平台 Node.js SDK"
+  },
+  {
+    "slug": "BDeMo/Non-IID-Dataset-Generator-Dirichlet",
+    "name": "Non-IID-Dataset-Generator-Dirichlet",
+    "description": "Generates uneven client data partitions for federated-learning experiments using a Dirichlet distribution."
+  },
+  {
+    "slug": "BDeMo/nutch",
+    "name": "nutch",
+    "description": "Mirror of Apache Nutch"
+  },
+  {
+    "slug": "BDeMo/oh-my-zsh",
+    "name": "oh-my-zsh",
+    "description": "A delightful community-driven (with 1,000+ contributors) framework for managing your zsh configuration. Includes 200+ optional plugins (rails, git, OSX, hub, capistrano, brew, ant, php, python, etc), over 140 themes to spice up your morning, and an auto-update tool so that makes it easy to keep up with the latest updates from the community."
+  },
+  {
+    "slug": "BDeMo/openvpn",
+    "name": "openvpn",
+    "description": "OpenVPN  is  an open source VPN daemon"
+  },
+  {
+    "slug": "BDeMo/openvpn-1",
+    "name": "openvpn-1",
+    "description": "A collection of OpenVPN software versions and related download information."
+  },
+  {
+    "slug": "BDeMo/openvpn-client",
+    "name": "openvpn-client",
+    "description": "OpenVPN GUI for Windows."
+  },
+  {
+    "slug": "BDeMo/openvpn-install",
+    "name": "openvpn-install",
+    "description": "OpenVPN road warrior installer for Debian, Ubuntu and CentOS"
+  },
+  {
+    "slug": "BDeMo/pFedBreD_public",
+    "name": "pFedBreD_public",
+    "description": "The official repo of pFedBreD (PRIOR, NeurIPS 2023)"
+  },
+  {
+    "slug": "BDeMo/pFedHN",
+    "name": "pFedHN",
+    "description": "Official code implementation for \"Personalized Federated Learning using Hypernetworks\" [ICML 2021]"
+  },
+  {
+    "slug": "BDeMo/pFedMe",
+    "name": "pFedMe",
+    "description": "Personalized Federated Learning with Moreau Envelopes (pFedMe) using Pytorch  (NeurIPS 2020)"
+  },
+  {
+    "slug": "BDeMo/PFL-Non-IID",
+    "name": "PFL-Non-IID",
+    "description": "Personalized federated learning simulation platform with non-IID and unbalanced dataset"
+  },
+  {
+    "slug": "BDeMo/PI",
+    "name": "PI",
+    "description": "A Sichuan University student project exploring speech transcription and text classification with Baidu tools."
+  },
+  {
+    "slug": "BDeMo/proj-mol",
+    "name": "proj-mol",
+    "description": "Graph-of-Shots: Few-Shot Molecular Graph Classification"
+  },
+  {
+    "slug": "BDeMo/proxy-switcher",
+    "name": "proxy-switcher",
+    "description": "A Gnome Shell Extension to switch the proxy mode."
+  },
+  {
+    "slug": "BDeMo/R-MeeTo",
+    "name": "R-MeeTo",
+    "description": "The webpage of R-MeeTo."
+  },
+  {
+    "slug": "NUS-HPC-AI-Lab/R-MeeTo",
+    "name": "R-MeeTo",
+    "description": "Give us minutes, we give back a faster Mamba. The official implementation of \"Faster Vision Mamba is Rebuilt in Minutes via Merged Token Re-training\"."
+  },
+  {
+    "slug": "BDeMo/ReIN",
+    "name": "ReIN",
+    "description": "ReIN — harness your code. An open-source agentic coding runtime with LLM tool use, hooks, permissions, and plugin system."
+  },
+  {
+    "slug": "BDeMo/Saliency-Aware-Principle-Selection-NeurIPS-2026-Official",
+    "name": "Saliency-Aware-Principle-Selection-NeurIPS-2026-Official",
+    "description": "NeurIPS 2026 | Saliency-Aware Principle Selection (SAP): training-free, visually grounded inference-time scaling for vision-language reasoning."
+  },
+  {
+    "slug": "BDeMo/SamGTO",
+    "name": "SamGTO",
+    "description": "Trains and inspects strategies for a simplified heads-up limit Texas Hold'em game using counterfactual regret minimization."
+  },
+  {
+    "slug": "BDeMo/SAP-NeurIPS2026-Code-Results",
+    "name": "SAP-NeurIPS2026-Code-Results",
+    "description": "Code Base"
+  },
+  {
+    "slug": "BDeMo/scijava-jupyter-kernel",
+    "name": "scijava-jupyter-kernel",
+    "description": "Write SciJava scripts in Jupyter notebook!"
+  },
+  {
+    "slug": "BDeMo/SCU_ThesisDissertation_LaTeXTemplate",
+    "name": "SCU_ThesisDissertation_LaTeXTemplate",
+    "description": "四川大学学位论文LaTeX模版_Powered by pkuthss-1.2beta"
+  },
+  {
+    "slug": "BDeMo/sdk-demo",
+    "name": "sdk-demo",
+    "description": "百度AI平台RESTful API SDK调用的示例"
+  },
+  {
+    "slug": "BDeMo/shadowsocks",
+    "name": "shadowsocks",
+    "description": "A legacy Shadowsocks fork whose README records the removal of the original content."
+  },
+  {
+    "slug": "BDeMo/shadowsocks_install",
+    "name": "shadowsocks_install",
+    "description": "Auto Install Shadowsocks Server for CentOS/Debian/Ubuntu"
+  },
+  {
+    "slug": "BDeMo/shadowsocks-android",
+    "name": "shadowsocks-android",
+    "description": "A shadowsocks client for Android"
+  },
+  {
+    "slug": "BDeMo/shadowsocks-libev",
+    "name": "shadowsocks-libev",
+    "description": "libev port of shadowsocks"
+  },
+  {
+    "slug": "BDeMo/shadowsocks-windows",
+    "name": "shadowsocks-windows",
+    "description": "If you want to keep a secret, you must also hide it from yourself."
+  },
+  {
+    "slug": "BDeMo/shadowsocksR_1nstall",
+    "name": "shadowsocksR_1nstall",
+    "description": "Auto Install ShadowsocksR Server for CentOS/Debian/Ubuntu. Thanks to @Teddysun"
+  },
+  {
+    "slug": "BDeMo/simple-obfs",
+    "name": "simple-obfs",
+    "description": "A simple obfuscating tool (Deprecated)"
+  },
+  {
+    "slug": "BDeMo/simple-obfs-android",
+    "name": "simple-obfs-android",
+    "description": "A simple obfuscating tool for Android"
+  },
+  {
+    "slug": "BDeMo/SkillNet",
+    "name": "SkillNet",
+    "description": "Create, Evaluate, and Connect AI Skills"
+  },
+  {
+    "slug": "BDeMo/skills",
+    "name": "skills",
+    "description": "Public repository for Agent Skills"
+  },
+  {
+    "slug": "BDeMo/spark",
+    "name": "spark",
+    "description": "Mirror of Apache Spark"
+  },
+  {
+    "slug": "BDeMo/SpeeD",
+    "name": "SpeeD",
+    "description": "SpeeD: A Closer Look at Time Steps is Worthy of Triple Speed-Up for Diffusion Model Training/"
+  },
+  {
+    "slug": "NUS-HPC-AI-Lab/SpeeD",
+    "name": "SpeeD",
+    "description": "SpeeD: A Closer Look at Time Steps is Worthy of Triple  Speed-Up for Diffusion Model Training"
+  },
+  {
+    "slug": "BDeMo/spring-batch",
+    "name": "spring-batch",
+    "description": "Spring Batch is a framework for writing offline and batch applications using Spring and Java"
+  },
+  {
+    "slug": "BDeMo/spring-framework",
+    "name": "spring-framework",
+    "description": "The Spring Framework"
+  },
+  {
+    "slug": "BDeMo/spring-integration",
+    "name": "spring-integration",
+    "description": "Spring Integration provides an extension of the Spring programming model to support the well-known Enterprise Integration Patterns (EIP)"
+  },
+  {
+    "slug": "BDeMo/spring-mybaits-template",
+    "name": "spring-mybaits-template",
+    "description": "Spring+MyBatis的基本配置模版"
+  },
+  {
+    "slug": "BDeMo/ss-fly",
+    "name": "ss-fly",
+    "description": "一键脚本搭建ss/ssr并开启bbr内核加速（Ubuntu/CentOS/Debian）"
+  },
+  {
+    "slug": "BDeMo/stagemonitor",
+    "name": "stagemonitor",
+    "description": "an open source solution to application performance monitoring for java server applications"
+  },
+  {
+    "slug": "BDeMo/starting-kit",
+    "name": "starting-kit",
+    "description": "Starting kit for the NeurIPS 2023 unlearning challenge"
+  },
+  {
+    "slug": "BDeMo/strman-java",
+    "name": "strman-java",
+    "description": "A Java 8 string manipulation library."
+  },
+  {
+    "slug": "BDeMo/supervised_pretraining_GN_WS",
+    "name": "supervised_pretraining_GN_WS",
+    "description": "Experimental code for supervised pretraining on molecular data using group normalization and weight standardization."
+  },
+  {
+    "slug": "BDeMo/Switch-DiT",
+    "name": "Switch-DiT",
+    "description": "[ECCV 2024] Official pytorch implementation of \"Switch Diffusion Transformer: Synergizing Denoising Tasks with Sparse Mixture-of-Experts\""
+  },
+  {
+    "slug": "BDeMo/tablesaw",
+    "name": "tablesaw",
+    "description": "The simplest way to slice data in Java"
+  },
+  {
+    "slug": "BDeMo/TD",
+    "name": "TD",
+    "description": "Complementary code for the Targeted Dropout paper"
+  },
+  {
+    "slug": "BDeMo/tensorflow",
+    "name": "tensorflow",
+    "description": "图解tensorflow 源码"
+  },
+  {
+    "slug": "BDeMo/tensorflow-1",
+    "name": "tensorflow-1",
+    "description": "Computation using data flow graphs for scalable machine learning"
+  },
+  {
+    "slug": "BDeMo/TensorFlow-Examples",
+    "name": "TensorFlow-Examples",
+    "description": "TensorFlow Tutorial and Examples for Beginners with Latest APIs"
+  },
+  {
+    "slug": "BDeMo/tModLoader",
+    "name": "tModLoader",
+    "description": "A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations"
+  },
+  {
+    "slug": "BDeMo/TORQUE-EZBuild",
+    "name": "TORQUE-EZBuild",
+    "description": "1-step shell for building pbs-torque computer cluster"
+  },
+  {
+    "slug": "BDeMo/v2rayNG",
+    "name": "v2rayNG",
+    "description": "A V2Ray client for Android, support Xray core and v2fly core"
+  },
+  {
+    "slug": "BDeMo/v8",
+    "name": "v8",
+    "description": "The official mirror of the V8 git repository"
+  },
+  {
+    "slug": "BDeMo/vue",
+    "name": "vue",
+    "description": "A progressive, incrementally-adoptable JavaScript framework for building UI on the web."
+  },
+  {
+    "slug": "BDeMo/winutils",
+    "name": "winutils",
+    "description": "Windows binaries for Hadoop versions (built from the git commit ID used for the ASF relase)"
+  },
+  {
+    "slug": "BDeMo/yolov4-pytorch",
+    "name": "yolov4-pytorch",
+    "description": "这是一个YoloV4-pytorch的源码，可以用于训练自己的模型。"
+  }
+]
