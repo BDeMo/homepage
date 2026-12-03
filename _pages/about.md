@@ -8,9 +8,15 @@ redirect_from:
   - /about.html
 ---
 
+<div class="homepage-ink" markdown="1">
+<canvas class="homepage-ink__canvas" aria-hidden="true"></canvas>
+
 Welcome! I am Mingjia (Samuel Jayden) Shi (石明佳). You can find my academic CV [here](https://github.com/BDeMo/Academic-Resume/raw/refs/heads/main/Mingjia_Shi_CV.pdf). I am an ENFP who probably should say less but usually has more to share. If the photo in the sidebar feels too casual, here is a [formal version](images/a_pic_of_mine_2.jpg). The numbers on <a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-261%20stars-409ba5?logo=github" alt="GitHub: 261 stars"></a> and [![Google Scholar Citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBDeMo%2Fhomepage%2Fmaster%2F_data%2Fscholar_badge.json&logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }}) are still going up, and one day they'll be so impressive that they won't matter. Please feel free to contact me about research collaborations, technical discussions, or simply to say hello.
 
+</div>
+
 <script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
+<script defer src="{{ '/assets/js/homepage-ink.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
 
 <p>
   <a href="https://github.com/BDeMo#year-list-container">

@@ -421,6 +421,24 @@ details {
   overflow-x: clip !important;
 }
 
+.homepage-ink {
+  position: relative;
+  isolation: isolate;
+}
+
+.homepage-ink__canvas {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .homepage-ink__canvas { display: none; }
+}
+
 .archive__subtitle {
   color: var(--tech-muted);
   border-color: var(--tech-border);
