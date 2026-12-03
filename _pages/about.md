@@ -16,6 +16,7 @@ Welcome! I am Mingjia (Samuel Jayden) Shi (石明佳). You can find my academic 
   <a href="https://github.com/BDeMo#year-list-container">
     <img src="https://ghchart.rshah.org/409ba5/BDeMo" alt="GitHub contributions over the past year" loading="lazy" style="max-width: 100%; height: auto;">
   </a>
+  <br><small>I’m on it, I’m on it! No need to rush me. 😅</small>
 </p>
 
 <details class="homepage-section" open markdown="1">
