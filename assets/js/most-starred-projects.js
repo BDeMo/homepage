@@ -34,7 +34,7 @@ async function renderMostStarredProjects() {
     );
     const uniqueProjects = [...new Map(publicProjects.map((repo) => [repo.id, repo])).values()];
     const badge = document.getElementById("github-total-stars");
-    if (badge) {
+    if (badge && repositories.every((repo) => repo !== null)) {
       const total = uniqueProjects.reduce((sum, repo) => sum + repo.stargazers_count, 0);
       const label = `${total.toLocaleString("en-US")} stars`;
       badge.alt = `GitHub: ${label}`;

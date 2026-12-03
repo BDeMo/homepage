@@ -173,7 +173,7 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 <details class="homepage-section" open markdown="1">
 <summary>⭐ GitHub &amp; Citations</summary>
 
-<a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-Stars-409ba5?logo=github" alt="GitHub stars"></a>
+<a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-261%20stars-409ba5?logo=github" alt="GitHub: 261 stars"></a>
 [![Google Scholar Citations](https://img.shields.io/badge/Google%20Scholar-Citations-4285F4?logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }})
 
 <details>
@@ -185,7 +185,7 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
   <li><a href="https://github.com/BDeMo/pFedBreD_public">pFedBreD</a> · ★ 9</li>
 </ol>
 </details>
-<script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
 
 </details>
 
