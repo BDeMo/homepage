@@ -173,14 +173,20 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 <details class="homepage-section" open markdown="1">
 <summary>⭐ GitHub &amp; Citations</summary>
 
-<ul id="github-top-repositories">
-  <li><a href="https://github.com/BDeMo?tab=repositories&amp;sort=stargazers">Browse my GitHub repositories by stars</a></li>
-</ul>
-<script defer src="{{ '/assets/js/github-top-repositories.js' | relative_url }}"></script>
+<table>
+  <thead><tr><th scope="col">Date (UTC)</th><th scope="col">GitHub stars</th><th scope="col">Citations</th></tr></thead>
+  <tbody id="impact-history">
+    {% assign metrics = site.data.impact_history | reverse %}
+    {% for snapshot in metrics %}
+    <tr><td>{{ snapshot.date }}</td><td>{{ snapshot.stars }}</td><td>{{ snapshot.citations | default: '—' }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+<script defer src="{{ '/assets/js/impact-history.js' | relative_url }}"></script>
 
-**Research collaboration:** [SpeeD](https://github.com/NUS-HPC-AI-Lab/SpeeD) · [![SpeeD stars](https://img.shields.io/github/stars/NUS-HPC-AI-Lab/SpeeD)](https://github.com/NUS-HPC-AI-Lab/SpeeD/stargazers)
+[GitHub](https://github.com/BDeMo) · [Google Scholar]({{ site.author.googlescholar }})
 
-**Citations:** [Current count on Google Scholar]({{ site.author.googlescholar }}). Still going up! One day the numbers will be so impressive they won't matter.
+Still going up! One day the numbers will be so impressive they won't matter.
 
 </details>
 

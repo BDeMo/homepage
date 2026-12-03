@@ -1,0 +1,33 @@
+name: Record GitHub stars
+
+on:
+  schedule:
+    - cron: '37 12 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: impact-history
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 .github/scripts/record_impact.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- _data/impact_history.json; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add _data/impact_history.json
+          git commit -m 'Record monthly GitHub star count'
+          gh auth setup-git
+          git push
