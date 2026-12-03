@@ -173,16 +173,18 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 <details class="homepage-section" open markdown="1">
 <summary>⭐ GitHub &amp; Citations</summary>
 
-[![GitHub Contributions](https://img.shields.io/badge/GitHub-Contributions-409ba5?logo=github)](https://github.com/BDeMo#year-list-container)
+<a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-Stars-409ba5?logo=github" alt="GitHub stars"></a>
 [![Google Scholar Citations](https://img.shields.io/badge/Google%20Scholar-Citations-4285F4?logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }})
 
-**Top 3 most-starred projects**
+<details>
+<summary>Top 3 most-starred projects</summary>
 
 <ol id="most-starred-projects">
   <li><a href="https://github.com/NUS-HPC-AI-Lab/SpeeD">SpeeD</a> · ★ 189</li>
   <li><a href="https://github.com/NUS-HPC-AI-Lab/R-MeeTo">R-MeeTo</a> · ★ 39</li>
   <li><a href="https://github.com/BDeMo/pFedBreD_public">pFedBreD</a> · ★ 9</li>
 </ol>
+</details>
 <script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}"></script>
 
 </details>
