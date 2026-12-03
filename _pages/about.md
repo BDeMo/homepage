@@ -173,7 +173,13 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 <details class="homepage-section" open markdown="1">
 <summary>⭐ GitHub &amp; Citations</summary>
 
-**Citations:** [235 on OpenAlex (Dec. 2026)](https://openalex.org/authors/A5049939413).
+**Citations:** [View citation count on Google Scholar]({{ site.author.googlescholar }}).
+
+**GitHub contributions · past year**
+
+<a href="https://github.com/BDeMo#year-list-container">
+  <img src="https://ghchart.rshah.org/409ba5/BDeMo" alt="BDeMo’s GitHub contribution activity over the past year" loading="lazy" style="max-width: 100%; height: auto;">
+</a>
 
 **Most-starred projects**
 
