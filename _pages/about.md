@@ -173,11 +173,14 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 <details class="homepage-section" open markdown="1">
 <summary>⭐ GitHub &amp; Citations</summary>
 
-- **SpeeD** (co-authored research) · [GitHub](https://github.com/NUS-HPC-AI-Lab/SpeeD) · [![SpeeD stars](https://img.shields.io/github/stars/NUS-HPC-AI-Lab/SpeeD)](https://github.com/NUS-HPC-AI-Lab/SpeeD/stargazers)
-- **pFedBreD** · [GitHub](https://github.com/BDeMo/pFedBreD_public) · [![pFedBreD stars](https://img.shields.io/github/stars/BDeMo/pFedBreD_public)](https://github.com/BDeMo/pFedBreD_public/stargazers)
-- **dLLM Reason** · [GitHub](https://github.com/BDeMo/dLLM_Reason) · [![dLLM Reason stars](https://img.shields.io/github/stars/BDeMo/dLLM_Reason)](https://github.com/BDeMo/dLLM_Reason/stargazers)
+<ul id="github-top-repositories">
+  <li><a href="https://github.com/BDeMo?tab=repositories&amp;sort=stargazers">Browse my GitHub repositories by stars</a></li>
+</ul>
+<script defer src="{{ '/assets/js/github-top-repositories.js' | relative_url }}"></script>
 
-**Citations:** [Current count on Google Scholar]({{ site.author.googlescholar }}). Still going up! Maybe one day the numbers will be impressive enough to stop counting.
+**Research collaboration:** [SpeeD](https://github.com/NUS-HPC-AI-Lab/SpeeD) · [![SpeeD stars](https://img.shields.io/github/stars/NUS-HPC-AI-Lab/SpeeD)](https://github.com/NUS-HPC-AI-Lab/SpeeD/stargazers)
+
+**Citations:** [Current count on Google Scholar]({{ site.author.googlescholar }}). Still going up! One day the numbers will be so impressive they won't matter.
 
 </details>
 
