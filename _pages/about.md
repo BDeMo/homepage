@@ -24,6 +24,25 @@ Welcome! I am Mingjia (Samuel Jayden) Shi (石明佳). You can find my academic 
 </details>
 
 <details class="homepage-section" open markdown="1">
+<summary>⭐ GitHub &amp; Citations</summary>
+
+<a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-261%20stars-409ba5?logo=github" alt="GitHub: 261 stars"></a>
+[![Google Scholar Citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBDeMo%2Fhomepage%2Fmaster%2F_data%2Fscholar_badge.json&logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }})
+
+<details>
+<summary>Top 3 most-starred projects</summary>
+
+<ol id="most-starred-projects">
+  <li><a href="https://github.com/NUS-HPC-AI-Lab/SpeeD">SpeeD</a> · ★ 189</li>
+  <li><a href="https://github.com/NUS-HPC-AI-Lab/R-MeeTo">R-MeeTo</a> · ★ 39</li>
+  <li><a href="https://github.com/BDeMo/pFedBreD_public">pFedBreD</a> · ★ 9</li>
+</ol>
+</details>
+<script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
+
+</details>
+
+<details class="homepage-section" open markdown="1">
 <summary>🎉 Latest News</summary>
 
 - [Sep. 26] My first-author paper SAP was accepted by NeurIPS 2026, and two co-authored papers, DD-Ranking and MemSuit, were accepted by NeurIPS 2026 (Oral) and EMNLP 2026, respectively.
@@ -167,25 +186,6 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 <!-- **JoSc** -->
 
 [Please see the full list in Google Scholar](https://scholar.google.com/citations?user=B6f3ImkAAAAJ)
-
-</details>
-
-<details class="homepage-section" open markdown="1">
-<summary>⭐ GitHub &amp; Citations</summary>
-
-<a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-261%20stars-409ba5?logo=github" alt="GitHub: 261 stars"></a>
-[![Google Scholar Citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBDeMo%2Fhomepage%2Fmaster%2F_data%2Fscholar_badge.json&logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }})
-
-<details>
-<summary>Top 3 most-starred projects</summary>
-
-<ol id="most-starred-projects">
-  <li><a href="https://github.com/NUS-HPC-AI-Lab/SpeeD">SpeeD</a> · ★ 189</li>
-  <li><a href="https://github.com/NUS-HPC-AI-Lab/R-MeeTo">R-MeeTo</a> · ★ 39</li>
-  <li><a href="https://github.com/BDeMo/pFedBreD_public">pFedBreD</a> · ★ 9</li>
-</ol>
-</details>
-<script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
 
 </details>
 
