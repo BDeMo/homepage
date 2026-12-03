@@ -9,23 +9,6 @@ redirect_from:
 
 Welcome! I am Mingjia (Samuel Jayden) Shi (石明佳). You can find my academic CV [here](https://github.com/BDeMo/Academic-Resume/raw/refs/heads/main/Mingjia_Shi_CV.pdf). I am an ENFP who probably should say less but usually has more to share. If the photo in the sidebar feels too casual, here is a [formal version](images/a_pic_of_mine_2.jpg). Please feel free to contact me about research collaborations, technical discussions, or simply to say hello.
 
-<details class="homepage-section" open markdown="1">
-<summary>👨‍🎓 Biography</summary>
-
-- I am a Ph.D. student in the VAST Lab at the University of Virginia, advised by [Jundong Li](https://jundongli.github.io/index.html).
-- I was an AI R&D Intern at [Nokia](https://www.nokia.com/) in Sunnyvale, California, from May to August 2026, where I worked on long-context compression and robustness.
-- I interned at [HoumoAI](https://www.houmoai.com/) until July 2025, working on resource-efficient AI for real-world and industrial applications.
-<!-- - It's the 2nd year (written in 2024) as an intern student at [NUS HPC-Lab](https://ai.comp.nus.edu.sg/), and I enojoy the challenges and interesting topics here (e.g. efficient AI, generative model, parameter generation and etc.). -->
-- I spent two years as a research intern at [NUS HPC-AI Lab](https://ai.comp.nus.edu.sg/), where I worked on resource-efficient AI and generative models.
-<!-- - From Sep. 2021 to June. 2024, I completed my master degree at Sichuan University majored in Artificial Intelligence, right where I had completed my 4-year bachelor's degree before, supervised by Prof. [Jiancheng Lv](https://center.dicalab.cn/). The majors of my career in Sichuan University are distributed optimization and learning (e.g., decentralized optimization and federated learning). -->
-- From September 2021 to June 2024, I completed my master's degree in Artificial Intelligence (Data Science) at Sichuan University, where I had also earned my bachelor's degree. I was supervised by Prof. [Jiancheng Lv](https://center.dicalab.cn/) and studied federated learning, decentralized data analysis, and large-scale learning systems.
-
-
-</details>
-
-<details class="homepage-section" open markdown="1">
-<summary>⭐ GitHub &amp; Citations</summary>
-
 <a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-261%20stars-409ba5?logo=github" alt="GitHub: 261 stars"></a>
 [![Google Scholar Citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBDeMo%2Fhomepage%2Fmaster%2F_data%2Fscholar_badge.json&logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }})
 
@@ -41,6 +24,18 @@ Still going up! One day the numbers will be so impressive they won't matter.
 </ol>
 </details>
 <script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
+
+<details class="homepage-section" open markdown="1">
+<summary>👨‍🎓 Biography</summary>
+
+- I am a Ph.D. student in the VAST Lab at the University of Virginia, advised by [Jundong Li](https://jundongli.github.io/index.html).
+- I was an AI R&D Intern at [Nokia](https://www.nokia.com/) in Sunnyvale, California, from May to August 2026, where I worked on long-context compression and robustness.
+- I interned at [HoumoAI](https://www.houmoai.com/) until July 2025, working on resource-efficient AI for real-world and industrial applications.
+<!-- - It's the 2nd year (written in 2024) as an intern student at [NUS HPC-Lab](https://ai.comp.nus.edu.sg/), and I enojoy the challenges and interesting topics here (e.g. efficient AI, generative model, parameter generation and etc.). -->
+- I spent two years as a research intern at [NUS HPC-AI Lab](https://ai.comp.nus.edu.sg/), where I worked on resource-efficient AI and generative models.
+<!-- - From Sep. 2021 to June. 2024, I completed my master degree at Sichuan University majored in Artificial Intelligence, right where I had completed my 4-year bachelor's degree before, supervised by Prof. [Jiancheng Lv](https://center.dicalab.cn/). The majors of my career in Sichuan University are distributed optimization and learning (e.g., decentralized optimization and federated learning). -->
+- From September 2021 to June 2024, I completed my master's degree in Artificial Intelligence (Data Science) at Sichuan University, where I had also earned my bachelor's degree. I was supervised by Prof. [Jiancheng Lv](https://center.dicalab.cn/) and studied federated learning, decentralized data analysis, and large-scale learning systems.
+
 
 </details>
 
