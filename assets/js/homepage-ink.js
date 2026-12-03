@@ -16,8 +16,8 @@ function attachHomepageInk() {
   const brushContext = brush.getContext("2d");
   if (!brushContext) return;
   const wash = brushContext.createRadialGradient(48, 48, 0, 48, 48, 48);
-  wash.addColorStop(0, "rgba(250, 250, 246, 0.7)");
-  wash.addColorStop(0.42, "rgba(250, 250, 246, 0.3)");
+  wash.addColorStop(0, "rgba(250, 250, 246, 0.86)");
+  wash.addColorStop(0.42, "rgba(250, 250, 246, 0.42)");
   wash.addColorStop(1, "rgba(250, 250, 246, 0)");
   brushContext.fillStyle = wash;
   brushContext.fillRect(0, 0, 96, 96);
@@ -51,7 +51,7 @@ function attachHomepageInk() {
       ctx.save();
       ctx.translate(x, y);
       ctx.rotate(turn);
-      ctx.globalAlpha = 0.065 * (1 - progress) ** 2;
+      ctx.globalAlpha = 0.12 * (1 - progress) ** 1.7;
       ctx.drawImage(brush, -radius, -radius * 0.54, radius * 2, radius * 1.08);
       ctx.restore();
     }
@@ -89,7 +89,7 @@ function attachHomepageInk() {
         radius: 16 + Math.random() * 24,
         angle: heading + (Math.random() - 0.5) * 2,
         spin: (Math.random() - 0.5) * 3,
-        lifetime: 0.9 + Math.random() * 0.8,
+        lifetime: 2 + Math.random() * 1.2,
         age: 0,
       });
     }
