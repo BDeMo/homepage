@@ -171,6 +171,23 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 </details>
 
 <details class="homepage-section" open markdown="1">
+<summary>⭐ GitHub &amp; Citations</summary>
+
+**Citations:** [235 on OpenAlex (Dec. 2026)](https://openalex.org/authors/A5049939413).
+
+**Most-starred projects**
+
+<ol id="most-starred-projects">
+  <li><a href="https://github.com/NUS-HPC-AI-Lab/SpeeD">SpeeD</a> · ★ 189</li>
+  <li><a href="https://github.com/NUS-HPC-AI-Lab/R-MeeTo">R-MeeTo</a> · ★ 39</li>
+  <li><a href="https://github.com/BDeMo/pFedBreD_public">pFedBreD</a> · ★ 9</li>
+  <li><a href="https://github.com/YinhanHe123/IAPO">IAPO</a> · ★ 6</li>
+</ol>
+<script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}"></script>
+
+</details>
+
+<details class="homepage-section" open markdown="1">
 <summary>🛎 Services</summary>
 
 **Selected conference reviewing:** NeurIPS, ICML, and ICLR; CVPR, ICCV, and ECCV; ACL Rolling Review (ARR), serving ACL, EMNLP, NAACL, and other ARR venues; ACM Multimedia; IJCNN, ICPP, ICASSP, ICONIP, etc.
