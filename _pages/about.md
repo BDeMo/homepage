@@ -174,7 +174,7 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 <summary>⭐ GitHub &amp; Citations</summary>
 
 <a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-261%20stars-409ba5?logo=github" alt="GitHub: 261 stars"></a>
-[![Google Scholar Citations](https://img.shields.io/badge/Google%20Scholar-Citations-4285F4?logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }})
+[![Google Scholar Citations](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FBDeMo%2Fhomepage%2Fmaster%2F_data%2Fscholar_badge.json&logo=googlescholar&logoColor=white)]({{ site.author.googlescholar }})
 
 <details>
 <summary>Top 3 most-starred projects</summary>
