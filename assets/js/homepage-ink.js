@@ -46,11 +46,16 @@ function attachHomepageInk() {
       }
       const radius = cloud.radius + 26 * progress;
       const turn = cloud.angle + cloud.spin * cloud.age;
-      const x = cloud.x + cloud.vx * cloud.age * (1 - progress * 0.45) + Math.cos(turn) * 12 * progress;
-      const y = cloud.y + cloud.vy * cloud.age * (1 - progress * 0.45) + Math.sin(turn) * 12 * progress;
+      const drag = Math.exp(-1.3 * dt);
+      cloud.vx = cloud.vx * drag + Math.cos(turn) * 22 * dt;
+      cloud.vy = cloud.vy * drag + Math.sin(turn) * 22 * dt - 8 * dt;
+      cloud.x += cloud.vx * dt;
+      cloud.y += cloud.vy * dt;
+      const stretch = 1 + Math.min(Math.hypot(cloud.vx, cloud.vy) / 140, 0.8);
       ctx.save();
-      ctx.translate(x, y);
-      ctx.rotate(turn);
+      ctx.translate(cloud.x, cloud.y);
+      ctx.rotate(Math.hypot(cloud.vx, cloud.vy) > 14 ? Math.atan2(cloud.vy, cloud.vx) : turn);
+      ctx.scale(stretch, 1 / Math.sqrt(stretch));
       ctx.globalAlpha = 0.12 * (1 - progress) ** 1.7;
       ctx.drawImage(brush, -radius, -radius * 0.54, radius * 2, radius * 1.08);
       ctx.restore();
@@ -78,8 +83,29 @@ function attachHomepageInk() {
       clouds.length = 0;
     }
 
-    const drift = Math.min(distance, 36);
+    const drift = Math.min(distance, 48);
     const heading = Math.atan2(dy, dx);
+    if (distance) {
+      // Give nearby ink both a shove along the stroke and a tangential kick.
+      for (const cloud of clouds) {
+        const alongStroke = Math.max(0, Math.min(1,
+          ((cloud.x - x) * -dx + (cloud.y - y) * -dy) / (distance * distance),
+        ));
+        const offsetX = cloud.x - (x - dx * alongStroke);
+        const offsetY = cloud.y - (y - dy * alongStroke);
+        const offset = Math.hypot(offsetX, offsetY);
+        if (offset >= 110) continue;
+        const weight = (1 - offset / 110) ** 2;
+        const swirl = (offsetX * dy - offsetY * dx >= 0 ? 1 : -1) * weight * drift;
+        cloud.vx += Math.cos(heading) * weight * drift - (offsetY / 110) * swirl * 3;
+        cloud.vy += Math.sin(heading) * weight * drift + (offsetX / 110) * swirl * 3;
+        const speed = Math.hypot(cloud.vx, cloud.vy);
+        if (speed > 190) {
+          cloud.vx *= 190 / speed;
+          cloud.vy *= 190 / speed;
+        }
+      }
+    }
     for (let index = 0; index < 4; index++) {
       clouds.push({
         x: x + (Math.random() - 0.5) * 28,
