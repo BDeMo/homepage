@@ -5,7 +5,7 @@ function attachHomepageInk() {
 
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
-  const area = canvas.parentElement;
+  document.body.append(canvas);
   const clouds = [];
   let frame = 0;
   let previousTime = 0;
@@ -60,19 +60,18 @@ function attachHomepageInk() {
     if (!frame) previousTime = 0;
   }
 
-  area.addEventListener("pointermove", (event) => {
+  window.addEventListener("pointermove", (event) => {
     if (motion.matches || event.pointerType === "touch") return;
-    const rect = area.getBoundingClientRect();
-    const x = event.clientX - rect.left;
-    const y = event.clientY - rect.top;
+    const x = event.clientX;
+    const y = event.clientY;
     const dx = lastPoint ? x - lastPoint.x : 0;
     const dy = lastPoint ? y - lastPoint.y : 0;
     const distance = Math.hypot(dx, dy);
     if (lastPoint && distance < 7) return;
     lastPoint = { x, y };
 
-    const width = Math.max(1, Math.round(rect.width));
-    const height = Math.max(1, Math.round(rect.height));
+    const width = window.innerWidth;
+    const height = window.innerHeight;
     if (canvas.width !== width || canvas.height !== height) {
       canvas.width = width;
       canvas.height = height;
@@ -98,7 +97,8 @@ function attachHomepageInk() {
     if (!frame) frame = requestAnimationFrame(paint);
   }, { passive: true });
 
-  area.addEventListener("pointerleave", () => { lastPoint = undefined; });
+  document.documentElement.addEventListener("pointerleave", () => { lastPoint = undefined; });
+  window.addEventListener("resize", clear);
   motion.addEventListener("change", clear);
 }
 
