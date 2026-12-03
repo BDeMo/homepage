@@ -171,6 +171,17 @@ Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/
 </details>
 
 <details class="homepage-section" open markdown="1">
+<summary>⭐ GitHub &amp; Citations</summary>
+
+- **SpeeD** (co-authored research) · [GitHub](https://github.com/NUS-HPC-AI-Lab/SpeeD) · [![SpeeD stars](https://img.shields.io/github/stars/NUS-HPC-AI-Lab/SpeeD)](https://github.com/NUS-HPC-AI-Lab/SpeeD/stargazers)
+- **pFedBreD** · [GitHub](https://github.com/BDeMo/pFedBreD_public) · [![pFedBreD stars](https://img.shields.io/github/stars/BDeMo/pFedBreD_public)](https://github.com/BDeMo/pFedBreD_public/stargazers)
+- **dLLM Reason** · [GitHub](https://github.com/BDeMo/dLLM_Reason) · [![dLLM Reason stars](https://img.shields.io/github/stars/BDeMo/dLLM_Reason)](https://github.com/BDeMo/dLLM_Reason/stargazers)
+
+**Citations:** [Current count on Google Scholar]({{ site.author.googlescholar }}). Still going up! Maybe one day the numbers will be impressive enough to stop counting.
+
+</details>
+
+<details class="homepage-section" open markdown="1">
 <summary>🛎 Services</summary>
 
 **Selected conference reviewing:** NeurIPS, ICML, and ICLR; CVPR, ICCV, and ECCV; ACL Rolling Review (ARR), serving ACL, EMNLP, NAACL, and other ARR venues; ACM Multimedia; IJCNN, ICPP, ICASSP, ICONIP, etc.
