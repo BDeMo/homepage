@@ -36,7 +36,7 @@ async function renderMostStarredProjects() {
     uniqueProjects.sort((a, b) => b.stargazers_count - a.stargazers_count ||
       a.full_name.localeCompare(b.full_name));
 
-    const items = uniqueProjects.map((repo) => {
+    const items = uniqueProjects.slice(0, 3).map((repo) => {
       const item = document.createElement("li");
       const link = document.createElement("a");
       link.href = repo.html_url;
