@@ -28,7 +28,7 @@ const readmeDescriptions = {
 };
 
 async function getGitHubData(path) {
-  const response = await fetch(`https://api.github.com${path}`);
+  const response = await fetch(`https://api.github.com${path}`, { cache: "no-cache" });
   if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
   return response.json();
 }
@@ -101,3 +101,26 @@ async function renderGitHubStats() {
 }
 
 renderGitHubStats();
+
+async function refreshScholarBadge() {
+  const badge = document.getElementById("scholar-citations");
+  if (!badge) return;
+
+  try {
+    const response = await fetch(
+      "https://raw.githubusercontent.com/BDeMo/homepage/master/_data/scholar_badge.json",
+      { cache: "no-cache" },
+    );
+    if (!response.ok) return;
+    const { message, checkedAt } = await response.json();
+    if (typeof message !== "string" || !/^\d[\d,]*$/.test(message)) return;
+    const label = `${message} citations`;
+    badge.src = `https://img.shields.io/badge/Google%20Scholar-${encodeURIComponent(label)}-4285F4?logo=googlescholar&logoColor=white`;
+    badge.alt = `Google Scholar: ${label}`;
+    if (checkedAt) badge.title = `Last verified ${checkedAt} (UTC)`;
+  } catch {
+    // Keep the count included in the published page.
+  }
+}
+
+refreshScholarBadge();

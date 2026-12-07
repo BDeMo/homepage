@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '17 8 * * *'
   workflow_dispatch:
+    inputs:
+      verified_citations:
+        description: 'Optional total copied from Google Scholar (Citations → All)'
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -19,8 +24,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install "scholarly==1.7.11" "bibtexparser==1.4.3" "httpx==0.27.2"
-      - run: python .github/scripts/update_scholar_badge.py
+      - if: inputs.verified_citations == ''
+        run: python -m pip install "scholarly==1.7.11" "bibtexparser==1.4.3" "httpx==0.27.2"
+      - name: Read Google Scholar citations
+        env:
+          VERIFIED_CITATIONS: ${{ inputs.verified_citations }}
+        run: |
+          if ! timeout 90s python -u .github/scripts/update_scholar_badge.py; then
+            echo "::error::Google Scholar did not return a usable count. Keeping the previous verified value."
+            exit 1
+          fi
       - name: Publish citation count
         run: |
           if git diff --quiet -- _data/scholar_badge.json; then exit 0; fi
@@ -28,4 +41,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add _data/scholar_badge.json
           git commit -m 'Refresh Google Scholar citation count'
+          git pull --rebase origin master
           git push origin HEAD:master
