@@ -27,19 +27,44 @@ const readmeDescriptions = {
   "YinhanHe123/IAPO": "Implements information-aware reinforcement learning to improve the token efficiency of language-model reasoning.",
 };
 
-async function getGitHubData(path) {
-  const response = await fetch(`https://api.github.com${path}`, { cache: "no-cache" });
-  if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
-  return response.json();
-}
-
-async function getPublicRepositories() {
-  const repositories = [];
-  for (let page = 1; ; page += 1) {
-    const batch = await getGitHubData(`/users/BDeMo/repos?type=owner&per_page=100&page=${page}`);
-    repositories.push(...batch);
-    if (batch.length < 100) return repositories;
+// The daily snapshot and the live badge must count the same public projects.
+async function getGitHubStats(token) {
+  async function getGitHubData(path) {
+    const response = await fetch(`https://api.github.com${path}`, {
+      cache: "no-cache",
+      headers: token ? { Authorization: `Bearer ${token}` } : {},
+      signal: AbortSignal.timeout(12000),
+    });
+    if (!response.ok) throw new Error(`GitHub returned ${response.status} for ${path}`);
+    return response.json();
   }
+
+  async function getPublicRepositories() {
+    const repositories = [];
+    for (let page = 1; ; page += 1) {
+      const batch = await getGitHubData(`/users/BDeMo/repos?type=owner&per_page=100&page=${page}`);
+      if (!Array.isArray(batch)) throw new Error("Invalid GitHub repository list");
+      repositories.push(...batch);
+      if (batch.length < 100) return repositories;
+    }
+  }
+
+  const [owned, ...linked] = await Promise.all([
+    getPublicRepositories(),
+    ...linkedProjects.map((name) => getGitHubData(`/repos/${name}`)),
+  ]);
+  if (!owned.length) throw new Error("Empty GitHub repository list");
+  const projects = new Map();
+  for (const repo of [...owned, ...linked]) {
+    if (repo.private) continue;
+    if (!repo.id || !Number.isSafeInteger(repo.stargazers_count) || repo.stargazers_count < 0) {
+      throw new Error("Invalid GitHub project data");
+    }
+    projects.set(repo.id, repo);
+  }
+  const uniqueProjects = [...projects.values()];
+  const total = uniqueProjects.reduce((sum, repo) => sum + repo.stargazers_count, 0);
+  return { uniqueProjects, total };
 }
 
 async function renderGitHubStats() {
@@ -48,21 +73,9 @@ async function renderGitHubStats() {
   if (!list && !badge) return;
 
   try {
-    const repositories = await Promise.all([
-      getPublicRepositories(),
-      ...linkedProjects.map((name) => getGitHubData(`/repos/${name}`).catch(() => null)),
-    ]);
-    const publicProjects = repositories.flat().filter(
-      (repo) => repo && !repo.private,
-    );
-    const uniqueProjects = [...new Map(publicProjects.map((repo) => [repo.id, repo])).values()];
-    if (badge && repositories.every((repo) => repo !== null)) {
-      const total = uniqueProjects.reduce((sum, repo) => sum + repo.stargazers_count, 0);
-      const label = `${total.toLocaleString("en-US")} stars`;
-      badge.alt = `GitHub: ${label}`;
-      badge.src = `https://img.shields.io/badge/GitHub-${encodeURIComponent(label)}-409ba5?logo=github`;
-    }
-    if (!list || repositories.some((repo) => repo === null)) return;
+    const { uniqueProjects, total } = await getGitHubStats();
+    if (badge) setStars(badge, total.toLocaleString("en-US"));
+    if (!list) return;
 
     uniqueProjects.sort((a, b) => a.name.localeCompare(b.name) ||
       a.full_name.localeCompare(b.full_name));
@@ -96,31 +109,44 @@ async function renderGitHubStats() {
     });
     if (items.length) list.replaceChildren(...items);
   } catch {
-    // Keep the project links usable if GitHub is unavailable.
+    if (badge) await refreshStoredBadge(badge, "github_badge", setStars);
   }
 }
 
-renderGitHubStats();
+function setStars(badge, message) {
+  const label = `${message} stars`;
+  badge.alt = `GitHub: ${label}`;
+  badge.src = `https://img.shields.io/badge/GitHub-${encodeURIComponent(label)}-409ba5?logo=github`;
+  badge.title = "Live from GitHub";
+}
 
-async function refreshScholarBadge() {
-  const badge = document.getElementById("scholar-citations");
-  if (!badge) return;
+function setCitations(badge, message) {
+  const label = `${message} citations`;
+  badge.src = `https://img.shields.io/badge/Google%20Scholar-${encodeURIComponent(label)}-4285F4?logo=googlescholar&logoColor=white`;
+  badge.alt = `Google Scholar: ${label}`;
+}
 
+async function refreshStoredBadge(badge, filename, render) {
   try {
     const response = await fetch(
-      "https://raw.githubusercontent.com/BDeMo/homepage/master/_data/scholar_badge.json",
+      `https://raw.githubusercontent.com/BDeMo/homepage/master/_data/${filename}.json`,
       { cache: "no-cache" },
     );
     if (!response.ok) return;
     const { message, checkedAt } = await response.json();
-    if (typeof message !== "string" || !/^\d[\d,]*$/.test(message)) return;
-    const label = `${message} citations`;
-    badge.src = `https://img.shields.io/badge/Google%20Scholar-${encodeURIComponent(label)}-4285F4?logo=googlescholar&logoColor=white`;
-    badge.alt = `Google Scholar: ${label}`;
-    if (checkedAt) badge.title = `Last verified ${checkedAt} (UTC)`;
+    if (typeof message !== "string" || !/^\d{1,3}(,\d{3})*$/.test(message)) return;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(checkedAt) || checkedAt < badge.dataset.checkedAt) return;
+    render(badge, message);
+    badge.title = `Last verified ${checkedAt} (UTC)`;
   } catch {
     // Keep the count included in the published page.
   }
 }
 
-refreshScholarBadge();
+if (typeof document !== "undefined") {
+  renderGitHubStats();
+  const scholar = document.getElementById("scholar-citations");
+  if (scholar) refreshStoredBadge(scholar, "scholar_badge", setCitations);
+} else if (typeof module !== "undefined") {
+  module.exports = { getGitHubStats };
+}
