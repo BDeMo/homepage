@@ -6,10 +6,10 @@ category: conferences
 permalink: /publication/2025-SpeeD
 excerpt: ''
 date: 2025-06-11
-venue: 'CVPR'
+venue: 'CVPR 2025'
 # slidesurl: ''
-paperurl: 'https://arxiv.org/abs/2405.17403'
-citation: 'A Closer Look at Time Steps is Worthy of Triple Speed-Up for Diffusion Model Training. CVPR 2025. K. Wang*,  M. Shi*, Y. Zhou*,Z. Yuan, Y. Shang, X. Peng, H. Zhang, Y. You'
+paperurl: 'https://openaccess.thecvf.com/content/CVPR2025/html/Wang_A_Closer_Look_at_Time_Steps_is_Worthy_of_Triple_CVPR_2025_paper.html'
+citation: 'Kai Wang*, Mingjia Shi*, Yukun Zhou, Zekai Li, Zhihang Yuan, Yuzhang Shang, Xiaojiang Peng, Hanwang Zhang, Yang You. A Closer Look at Time Steps is Worthy of Triple Speed-Up for Diffusion Model Training. CVPR 2025.'
 ---
 
 Theoretically and empirically, we divide the DDPM scheduler and corresponding time steps in the diffusion process into three areas: acceleration, deceleration and convergence, according to the status of process increments.

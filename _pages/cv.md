@@ -9,51 +9,21 @@ redirect_from:
 
 {% include base_path %}
 
-[Download my academic CV (PDF)](https://github.com/BDeMo/Academic-Resume/raw/refs/heads/main/Mingjia_Shi_CV.pdf)
+[Download my academic CV (PDF)](https://drive.google.com/file/d/1Ay1hWzACDLNuKZuzFZQ2OoxA0Ae9coiR/view?usp=sharing) · [GitHub copy](https://github.com/BDeMo/Academic-Resume/raw/refs/heads/main/Mingjia_Shi_CV.pdf)
 
 Education
 ======
-<!-- * Ph.D in Version Control Theory, GitHub University, 2018 (expected) -->
-* Ph.D candidate in University of Virginia, 2025-
-* M.E. in Sichuan University University, 2021-2024
-* B.E. in Sichuan University University, 2015-2019
+* Ph.D. in Computer Engineering, University of Virginia, 2025–present
+* M.Eng. in Artificial Intelligence, Sichuan University, 2021–2024
+* B.Eng. in Computer Science, Sichuan University, 2015–2019
 
-Work experience
+Research and Industry Experience
 ======
-<!-- * Summer 2024: Intern Researcher
-  * Shanghai AI Lab
-  * Duties includes: Multimodal LLM and Token efficiency
-  * Supervisor: Kaipeng Zhang  -->
-
-* May-August 2026: AI R&D Intern at Nokia
-  * Sunnyvale, California, United States (on-site)
-  * Research focus: long-context compression and robustness.
-
-* Winter 2025: Research Intern at HoumoAI
-  * DUties includes: Research on Resource Preserving Data Application
-
-* Winter 2023: Research Intern at Lenovo
-  <!-- * Lenovo AI Reasearch in Beijing -->
-  * Based in Beijing
-  <!-- * Duties includes: Research on  Federated Learning and Videos Analysis -->
-  * Duties includes: Research on Resource Preserving Data Application, Decentralized Data Analyses
-
-* Winter 2022: Intern Student at NUS HPC Lab
-  <!-- * NUS HPC-AI Lab -->
-  * Duties includes: Research on Resource Preserving Data Application
-
-* Summer 2018: Research Intern at Lenovo
-  * Based in Chengdu
-  * Duties included: Decentralized Data Analyses
-  
-<!-- Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3 -->
+* May–August 2026: AI R&D Intern, Nokia, Sunnyvale, CA. Robust long-context compression.
+* January–July 2025: Research Intern, HoumoAI, Nanjing. Efficient AI and model parameter modeling.
+* June 2023–January 2025: Research Intern, HPC-AI Lab, National University of Singapore. Efficient diffusion training and model acceleration.
+* November 2023–January 2024: Research Intern, Lenovo, Beijing. Decentralized data analysis.
+* June–August 2018: Research Intern, Lenovo, Chengdu. Decentralized data analysis systems.
 
 Publications
 ======

@@ -10,7 +10,7 @@ redirect_from:
 
 <canvas class="homepage-ink__canvas" aria-hidden="true"></canvas>
 
-Welcome! I am Mingjia (Samuel Jayden) Shi (石明佳). You can find my academic CV [here](https://github.com/BDeMo/Academic-Resume/raw/refs/heads/main/Mingjia_Shi_CV.pdf). I am an ENFP who probably should say less but usually has more to share. If the photo in the sidebar feels too casual, here is a [formal version](images/a_pic_of_mine_2.jpg). The numbers on <a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-{{ site.data.github_badge.message | uri_escape }}%20stars-409ba5?logo=github" alt="GitHub: {{ site.data.github_badge.message | escape }} stars" data-checked-at="{{ site.data.github_badge.checkedAt }}" title="Last verified {{ site.data.github_badge.checkedAt }} (UTC)"></a> and <a href="{{ site.author.googlescholar }}"><img id="scholar-citations" src="https://img.shields.io/badge/Google%20Scholar-{{ site.data.scholar_badge.message | uri_escape }}%20citations-4285F4?logo=googlescholar&amp;logoColor=white" alt="Google Scholar: {{ site.data.scholar_badge.message | escape }} citations" data-checked-at="{{ site.data.scholar_badge.checkedAt }}" title="Last verified {{ site.data.scholar_badge.checkedAt }} (UTC)"></a> are still going up, and one day they'll be so impressive that they won't matter. Please feel free to contact me about research collaborations, technical discussions, or simply to say hello.
+Welcome! I am Mingjia (Samuel Jayden) Shi (石明佳). You can find my academic CV [here](https://drive.google.com/file/d/1Ay1hWzACDLNuKZuzFZQ2OoxA0Ae9coiR/view?usp=sharing). I am an ENFP who probably should say less but usually has more to share. If the photo in the sidebar feels too casual, here is a [formal version](images/a_pic_of_mine_2.jpg). The numbers on <a href="https://github.com/BDeMo?tab=repositories"><img id="github-total-stars" src="https://img.shields.io/badge/GitHub-{{ site.data.github_badge.message | uri_escape }}%20stars-409ba5?logo=github" alt="GitHub: {{ site.data.github_badge.message | escape }} stars" data-checked-at="{{ site.data.github_badge.checkedAt }}" title="Last verified {{ site.data.github_badge.checkedAt }} (UTC)"></a> and <a href="{{ site.author.googlescholar }}"><img id="scholar-citations" src="https://img.shields.io/badge/Google%20Scholar-{{ site.data.scholar_badge.message | uri_escape }}%20citations-4285F4?logo=googlescholar&amp;logoColor=white" alt="Google Scholar: {{ site.data.scholar_badge.message | escape }} citations" data-checked-at="{{ site.data.scholar_badge.checkedAt }}" title="Last verified {{ site.data.scholar_badge.checkedAt }} (UTC)"></a> are still going up, and one day they'll be so impressive that they won't matter. Please feel free to contact me about research collaborations, technical discussions, or simply to say hello.
 
 <script defer src="{{ '/assets/js/most-starred-projects.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
 <script defer src="{{ '/assets/js/homepage-ink.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
@@ -96,28 +96,31 @@ My primary research focus is **Efficient AI**. I study efficiency across the AI 
 📅 **2026**:
 
 1. **NeurIPS 2026** Saliency-Aware Multi-Route Thinking: Grounding and Reasoning on Vision-Language Agents.
-<u>M. Shi</u>, Y. He, Y. Zhu, J. Li
-([preprint](https://arxiv.org/abs/2602.16702), [details]({{ '/publication/2026-SAP' | relative_url }}))
-1. **ECCV 2026** Dive into the Implicit Biases of Low-rank Vision-language Alignment.
+<u>M. Shi</u>, Y. He, Y. Zhu, C. Dong, J. Li
+([conference](https://neurips.cc/virtual/2026/poster/150336), [preprint](https://arxiv.org/abs/2602.16702), [details]({{ '/publication/2026-SAP' | relative_url }}))
+1. **ECCV 2026** Dive Into the Implicit Biases of Low-Rank Vision-Language Alignment.
 <u>M. Shi</u>, S. Wang, X. Wang, S. Zhou, K. Wang, T. Fu, C. Zhao, A. Su, P. Jiang, M. Wu
-([paper](https://arxiv.org/abs/2607.08194))
+([paper](https://doi.org/10.1007/978-3-032-37531-5_14))
 1. **NeurIPS 2026 (Oral)** DD-Ranking: Rethinking the Evaluation of Dataset Distillation.
-Z. Li, X. Zhong, S. Khaki, Z. Liang, Y. Zhou, <u>M. Shi,</u> Z. Wang, X. Zhao, W. Zhao, Z. Qin, M. Wu, P. Zhou, H. Wang, D. J. Zhang, J. Liu, S. Wang, D. Liu, L. Zhang, G. Li, K. Wang, Z. Zhu, Z. Ma, J. T. Zhou, J. Lv, Y. Jin, P. Wang, K. Zhang, L. Lyu, Y. Huang, Z. Akata, Z. Deng, X. Wu, G. Cazenavette, Y. Shang, J. Cui, J. Gu, Q. Zheng, H. Ye, S. Wang, X. Wang, Y. Yan, A. Yao, M. Z. Shou, T. Chen, H. Bilen, B. Mirzasoleiman, M. Kellis, K. N. Plataniotis, Z. Wang, B. Zhao, Y. You, K. Wang
-([paper](https://arxiv.org/abs/2505.13300))
+Z. Li, X. Zhong, S. Khaki, Z. Liang, Y. Zhou, <u>M. Shi,</u> Z. Wang, X. Zhao, W. Zhao, Z. Qin, M. Wu, P. Zhou, H. Wang, D. J. Zhang, J. Liu, S. Wang, D. Liu, L. Zhang, G. Li, K. Wang, Z. Zhu, Z. Ma, J. T. Zhou, J. Lv, Y. Jin, P. Wang, K. Zhang, Y. Huang, Z. Deng, X. Wu, G. Cazenavette, Y. Shang, J. Cui, J. Gu, Q. Zheng, H. Ye, S. Wang, X. Wang, Y. Yan, A. Yao, M. Z. Shou, T. Chen, H. Bilen, B. Mirzasoleiman, M. Kellis, K. N. Plataniotis, Z. Wang, B. Zhao, Y. You, K. Wang
+([conference](https://neurips.cc/virtual/2026/poster/139355), [preprint](https://arxiv.org/abs/2505.13300))
 1. **EMNLP 2026** Grounding Memory Summarization in Utility Intent.
 Z. Lei, <u>M. Shi</u>, X. Fu, H. He, Q. R. Wang, J. Li
-([paper]({{ '/files/2026-MemSuit.pdf' | relative_url }}), [details]({{ '/publication/2026-MemSuit' | relative_url }}))
+([paper](https://aclanthology.org/2026.emnlp-main.358/), [details]({{ '/publication/2026-MemSuit' | relative_url }}))
 1. **ICML 2026** IAPO: Information-Aware Policy Optimization for Token-Efficient Reasoning.
 Y. He, Y. Zhu, <u>M. Shi</u>, W. Zheng, L. Su, X. Wang, Q. Guo, J. Li
-([paper](https://arxiv.org/abs/2602.19049), [code](https://github.com/YinhanHe123/IAPO))
+([paper](https://proceedings.mlr.press/v306/he26ba.html), [code](https://github.com/YinhanHe123/IAPO))
+
+1. **arXiv 2026 (preprint)** Adapting Context Compression for Long-Horizon Agents with Counterfactual Continuations.
+G. Min, L. Wu, <u>M. Shi</u>, Y. He, M. Darbari, L. Hong, C. Chen ([paper](https://arxiv.org/abs/2609.36526))
 
 📅 **2025**:
 
-1. **Arxiv 2025** Make Optimization Once and for All with Fine-grained Guidance. Arxiv. <u>M. Shi,</u> R. Lin, X. Chen, Y. Zhou, Z. Ding, P. Li, T. Wang, K. Wang, Z. Wang, J. Zhang, T. Chen.
+1. **arXiv 2025 (preprint)** Make Optimization Once and for All with Fine-grained Guidance. <u>M. Shi</u>\*, R. Lin\*, X. Chen, Y. Zhou, Z. Ding, P. Li, T. Wang, K. Wang, Z. Wang, J. Zhang, T. Chen.
 ([paper](https://arxiv.org/abs/2503.11462))
 1. **CVPR 2025** A Closer Look at Time Steps is Worthy of Triple Speed-Up for Diffusion Model Training.
 K. Wang\*, <u>M. Shi</u>\*, Y. Zhou, Z. Li, Z. Yuan, Y. Shang, X. Peng, H. Zhang, Y. You
-([paper](https://arxiv.org/abs/2405.17403), [code](https://github.com/NUS-HPC-AI-Lab/SpeeD))
+([paper](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_A_Closer_Look_at_Time_Steps_is_Worthy_of_Triple_CVPR_2025_paper.html), [code](https://github.com/NUS-HPC-AI-Lab/SpeeD))
 <!-- **CVPR 2025** -->
 1. **NeurIPS 2025** Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights.
 Z. Liang, D. Tang, Y. Zhou, X. Zhao, <u>M. Shi,</u> W. Zhao, Z. Li, P. Wang, K. Schürholt, D. Borth, M. M. Bronstein, Y. You, Z. Wang, K. Wang
@@ -125,16 +128,16 @@ Z. Liang, D. Tang, Y. Zhou, X. Zhao, <u>M. Shi,</u> W. Zhao, Z. Li, P. Wang, K. 
 1. **NeurIPS 2025** Pruning-Robust Mamba with Asymmetric Multi-Scale Scanning Paths. J. Lv, Y. Zhou, <u>M. Shi</u>, Z. Liang, P.  Zhang, X. Peng, W. Zhao, Z. Zhu, J. Lv, Q. Ye, K. Wang
 ([paper](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=B6f3ImkAAAAJ&citation_for_view=B6f3ImkAAAAJ:XiSMed-E-HIC))
 1. **NeurIPS 2025** Tackling Feature-Classifier Mismatch in Federated Learning via Prompt-Driven Feature Transformation.
-X. Wu, J. Niu, X. Liu, <u>M. Shi</u>, G. Zhu, S. Tang
-([paper](https://arxiv.org/abs/2407.16139))
-1. **NeurIPS 2025** REPA Works Until It Does not: Early-Stopped, Holistic Alignment Supercharges Diffusion Training.
+X. Wu, X. Liu, J. Niu, G. Zhu, <u>M. Shi</u>, S. Tang, J. Yuan
+([paper](https://papers.nips.cc/paper_files/paper/2025/hash/6a9b9b04ecf1e0b230fd39b8ed9c65ca-Abstract-Conference.html))
+1. **NeurIPS 2025** REPA Works Until It Doesn't: Early-Stopped, Holistic Alignment Supercharges Diffusion Training.
 Z. Wang, W. Zhao, Y. Zhou, Z. Li, Z. Liang, <u>M. Shi,</u> X. Zhao, P. Zhou, K. Zhang, Z. Wang, K. Wang, Y. You
 ([paper](https://arxiv.org/abs/2505.16792))
 1. **CVPR 2025** Ferret: An Efficient Online Continual Learning Framework under Varying Memory Constraints.
 Y. Zhou, Y. Tian, J. Lv, <u>M. Shi</u>, Y. Li, Q. Ye, S. Zhang, J. Lv
 ([paper](https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_Ferret_An_Efficient_Online_Continual_Learning_Framework_under_Varying_Memory_CVPR_2025_paper.html))
 <!-- **CVPR 2025** -->
-1. **TNNLS** E-3SFC: Communication-Efficient Federated Learning With Double-Way Features Synthesizing.
+1. **IEEE TNNLS 2025** E-3SFC: Communication-Efficient Federated Learning With Double-Way Features Synthesizing.
 Y. Zhou*, Y. Tian*, <u>M. Shi</u>, Y. Li, Y. Sun, Q. Ye, J. Lv
 ([paper](https://arxiv.org/pdf/2502.03092))
 1. **ACL 2025 Findings** GSQ-Tuning: Group-Shared Exponents Integer in Fully Quantized Training for LLMs On-Device Fine-tuning. S. Zhou*, S. Wang*, Z. Yuan*, <u>M. Shi,</u> Y. Shang, D. Yang ([paper](https://arxiv.org/abs/2502.12913))
@@ -146,7 +149,7 @@ H. Gao, <u>M. Shi</u>, Y. Zhou, D. Xiong, Q. Ye, J. Lv
 
 *Released Pre-Print*
 1. **Arxiv 2024** Faster Vision Mamba is Rebuilt in Minutes via Merged Token Re-training.
-<u>M. Shi</u>\*, Y. Zhou*, R. Yu, Z. Li, Z. Liang, X. Zhao, X. Peng, T Rajpurohit, R. Vedantam, W. Zhao, K. Wang, Y. You.
+<u>M. Shi</u>\*, Y. Zhou*, R. Yu, Z. Li, Z. Liang, X. Zhao, X. Peng, S. R. Vedantam, W. Zhao, K. Wang, Y. You.
 ([paper](https://arxiv.org/abs/2412.12496), [code](https://github.com/NUS-HPC-AI-Lab/R-MeeTo), [page](https://bdemo.github.io/R-MeeTo/))
 <!-- **Arxiv** -->
 <!-- 1. **Arxiv 2024** Tackling Feature-Classifier Mismatch in Federated Learning via Prompt-Driven Feature Transformation.
@@ -169,17 +172,17 @@ Y. Zhou, <u>M. Shi</u>, Y. Li, Y. Sun, Q. Ye, J. Lv ([paper](https://openaccess.
 <!-- **ICCV 2023** -->
 
 *Journal*
-1. **InfoSci** DeFTA: A Plug-and-Play Peer-to-Peer Decentralized Federated Learning Framework.
+1. **Information Sciences 2024** DeFTA: A Plug-and-Play Peer-to-Peer Decentralized Federated Learning Framework.
 Y. Zhou, <u>M. Shi</u>, Y. Tian, Q. Ye, J. Lv ([paper](https://www.sciencedirect.com/science/article/pii/S002002552400495X))
 <!-- **InfoSci** -->
-1. **Trans.ETCI** DLB: a dynamic load balance strategy for distributed training of deep neural networks.
+1. **IEEE TETCI 2023** DLB: A Dynamic Load Balance Strategy for Distributed Training of Deep Neural Networks.
 Q. Ye, Y. Zhou, <u>M. Shi</u>, Y. Sun, J. Lv ([paper](https://ieeexplore.ieee.org/abstract/document/9960865/))
 <!-- **Trans.ETCI** -->
-1. **JoSc** FLSGD: free local SGD with parallel synchronization.
+1. **Journal of Supercomputing 2022** FLSGD: free local SGD with parallel synchronization.
 Q. Ye, Y. Zhou, <u>M. Shi</u>, J. Lv ([paper](https://link.springer.com/article/10.1007/s11227-021-04267-5))
 <!-- **JoSc** -->
 
-[Please see the full list in Google Scholar](https://scholar.google.com/citations?user=B6f3ImkAAAAJ)
+[View all publications]({{ '/publications/' | relative_url }}) · [Google Scholar](https://scholar.google.com/citations?user=B6f3ImkAAAAJ)
 
 </details>
 

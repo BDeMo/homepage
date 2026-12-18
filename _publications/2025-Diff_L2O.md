@@ -6,9 +6,9 @@ category: preprints
 permalink: /publication/2025-Diff_L2O
 excerpt: ''
 date: 2025-03-14
-venue: 'Arxiv'
+venue: 'arXiv preprint (2025)'
 paperurl: 'https://arxiv.org/abs/2503.11462'
-citation: 'Make Optimization Once and for All with Fine-grained Guidance. Arxiv. M. Shi, R. Lin, X. Chen, Y. Zhou, Z. Ding, P. Li, T. Wang, K. Wang, Z. Wang, J. Zhang, T. Chen.'
+citation: 'Mingjia Shi*, Ruihan Lin*, Xuxi Chen, Yuhao Zhou, Zezhen Ding, Pingzhi Li, Tong Wang, Kai Wang, Zhangyang Wang, Jiheng Zhang, Tianlong Chen. Make Optimization Once and for All with Fine-grained Guidance. arXiv preprint (2025).'
 ---
 
 Modeling parameter space during optimization.
