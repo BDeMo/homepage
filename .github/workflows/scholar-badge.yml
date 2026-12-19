@@ -9,7 +9,8 @@ on:
       - .github/scripts/update_scholar_badge.py
       - assets/js/most-starred-projects.js
   schedule:
-    - cron: '17 8 * * *'
+    # Three opportunities per UTC day. Stop polling each source once it succeeds.
+    - cron: '17 0,8,16 * * *'
   workflow_dispatch:
     inputs:
       verified_citations:
@@ -28,17 +29,41 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: master
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Select badges still due for verification
+        id: due
+        shell: python
+        run: |
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          today = datetime.now(timezone.utc).date().isoformat()
+          manual = os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch"
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              for source in ("github", "scholar"):
+                  path = Path(f"_data/{source}_badge.json")
+                  try:
+                      checked = json.loads(path.read_text(encoding="utf-8")).get("checkedAt")
+                  except (OSError, ValueError, AttributeError):
+                      checked = None
+                  due = manual or checked != today
+                  print(f"{source}: last checked {checked}, refresh={due}")
+                  print(f"{source}={str(due).lower()}", file=out)
       - name: Read GitHub stars
         id: stars
+        if: steps.due.outputs.github == 'true'
         continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: timeout 90s node .github/scripts/update_github_badge.js
       - name: Read Google Scholar citations
         id: scholar
+        if: steps.due.outputs.scholar == 'true'
         continue-on-error: true
         env:
           VERIFIED_CITATIONS: ${{ inputs.verified_citations }}

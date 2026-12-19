@@ -35,18 +35,23 @@ def profile_citations(html):
 
 def fetch_citations():
     try:
-        return profile_citations(read_url(f"https://scholar.google.com/citations?user={AUTHOR_ID}&hl=en"))
+        count = profile_citations(read_url(f"https://scholar.google.com/citations?user={AUTHOR_ID}&hl=en"))
+        print(f"Google Scholar profile: {count:,} citations")
+        return count
     except (OSError, ValueError) as error:
         print(f"Scholar profile unavailable ({error}), checking Google Scholar Badge")
 
     data = json.loads(read_url(f"https://google-scholar-badge.vercel.app/citations?user={AUTHOR_ID}"))
     if data.get("label") != "Citations":
         raise ValueError("Unexpected Google Scholar Badge response")
-    count = parse_count(data["message"])
-    # The secondary service can lag behind a count read directly from Scholar.
+    count = parse_count(str(data["message"]))
+    # An undated, unchanged cache cannot confirm today's count. Leave the
+    # verification date untouched so a later scheduled run can try again.
     previous = json.loads(Path("_data/scholar_badge.json").read_text(encoding="utf-8"))
-    if count < parse_count(previous["message"]):
-        raise ValueError("Cached Scholar count is below the last verified total")
+    last = parse_count(previous["message"])
+    if count <= last:
+        raise ValueError(f"Cached Scholar count {count:,} does not advance the last total {last:,}")
+    print(f"Google Scholar Badge fallback: {count:,} citations")
     return count
 
 
