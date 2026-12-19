@@ -5,62 +5,58 @@ permalink: /blog/what-is-knowledge-worth/
 date: 2026-12-18
 essay: true
 essay_number: 1
-excerpt: "I work on efficient AI. I spend a fair amount of time trying to make it cheaper for a machine to do things I spent years learning to do. This makes planning the rest of my education a little awkward."
+excerpt: "Who’s the best programmer in the world? Whoever has the most money and the most compute. They can hire the best programmers in the world. Worst case, they can always hire an AI."
 ---
 
 Who’s the best programmer in the world?
 
-Probably the person with the most money and the most compute. They can hire the best programmers in the world. Failing that, they can always hire an AI.
+Whoever has the most money and the most compute. They can hire the best programmers in the world. Worst case, they can always hire an AI.
 
-I cheated a little. I asked who could *write* the code and answered who could *get it written*.
+As a programmer, I’d be a little happier if the joke ended one sentence earlier.
 
-I work on efficient AI. I spend a fair amount of time trying to make it cheaper for a machine to do things I spent years learning to do. This makes planning the rest of my education a little awkward.
+Say we’ve run six experiments and somehow managed to save the logs in seven different formats. I’m pretty good at getting all the numbers into one table. I’ve had a lot of practice. These days, someone who’s never written a line of Python can ask an AI to do it and quite possibly beat me to lunch.
 
-Give me a folder full of messy log files and an AI assistant, and I can probably turn them into a decent spreadsheet about as fast as a much better programmer could. On repetitive tasks like this, AI narrows the gap between us. I imagine robots could do something similar for physical work.
+How much is that particular bit of my education worth now?
 
-So what happens to the price of a bowl of rice?
+AI seems to narrow the gap between people on tasks that involve doing the same bit of thinking over and over. I imagine robots might eventually do much the same for physical labor. If the value of my labor changes, what else changes with it?
 
-![A lineworker eats rice beside an unplugged robot arm, with power lines crossing the fields behind them.](lunch-break.png)
+Somehow I ended up thinking about rice.
 
-Bear with me. A person hauling equipment all day burns calories. A robot doing the hauling draws electricity. If enough of the work changes hands, you might expect us to need a little less food and a lot more power. Should we put fewer resources into agriculture and more into the grid?
+Suppose I spend all morning unloading trucks. By noon I’m hungry enough to eat two bowls of rice. If a robot takes over the unloading, maybe one bowl will do. The robot, meanwhile, needs electricity. Multiply this by a few million people and I’m already thinking we ought to invest a little less in agriculture and a little more in the power grid.
 
-Now picture the afternoon before the power comes on.
+Where am I going to plug in a few million robots?
 
-Somebody has to put up the towers, string the lines, and drive the trucks that bring in the equipment. The trucks need fuel. The crew needs lunch. And the robot that’s supposed to do the hauling is sitting there waiting to be plugged in.
+We might need to build a few more power plants and run transmission lines out to places that have never needed much electricity. Somebody has to haul all that steel up a mountain. The trucks and excavators need fuel, and until the robots can do the job, somebody has to go up there with them.
 
-I can make up a steady state in which the arithmetic works out beautifully. I have no idea how long it takes to get there, how much work we’ll do along the way, or what someone will invent halfway through that changes the arithmetic again.
+Come to think of it, that somebody might be me. I’d like my second bowl of rice back.
 
-For much the same reason, I’m wary of planning my education around somebody’s forecast of what AI will do in ten years. I have to decide what to do with my Tuesday afternoon. Luckily, my job gives me a pretty good view of what AI can do *this* Tuesday.
+![A lineworker eats rice beside an unplugged robot arm, with power lines crossing the fields behind him.](lunch-break.png)
 
-Suppose I’m trying to speed up an AI assistant by compressing a long document before the model reads it. I need to export a timing log from a profiler I’ve never used. I can get the command for a handful of tokens and check the output in seconds. There’s a decent chance I’ll never use that profiler again. I’m happy to forget the command by dinner.
+Somewhere in my calculation I’d quietly skipped ahead to a new steady state. I’d even picked one. How long would it take to get there? How much food and fuel would we go through on the way? By the time the first power plant is up and running, somebody might have invented something that sends the whole business off in another direction.
 
-Here’s something I’d like to remember.
+For all I know, the transition might last longer than I do.
 
-With the full document, the assistant takes five seconds to answer. With the compressed version, it takes two. I’m halfway through writing “2.5× faster” when someone asks how long the compression took.
+I started out trying to figure out what a programmer was worth and got stuck on lunch.
 
-Four seconds.
+I have a little more say over what I do *after* lunch.
 
-I’ve got a 2.5× speedup for my paper. You’ve got an extra second to wait.
+I suppose those of us who work on AI have a small advantage here. We spend a good part of the day finding out what a model can do and where it still falls on its face. Lately I’ve been thinking about that boundary whenever I sit down to plan my week.
 
-It’s the robot again. I started the clock after somebody had already built the power line.
+If I need a particularly obscure LaTeX command to coax a footnote into the right place under a table, a few tokens will probably get me there. I may run into that exact problem once in my life. I’m quite happy to forget the command.
 
-But what if I did the compression while you were typing? What if you asked ten questions about the same document and I only had to compress it once? Now I want to know how you actually use the assistant. That’s a much more interesting experiment.
+Things get a bit more uncomfortable when I’m picking a research problem to spend the next year of my PhD on. By the time I finish writing a paper about something a model can’t do, will I still be able to get it to fail?
 
-An AI could have pointed out the missing four seconds. It could probably have done so in fewer words than I just did. The trouble is that if I’m pleased enough with my speedup, it may never occur to me to ask.
+If you asked me today what I think AI still lacks, one thing that comes to mind is *taste*.
 
-This is where I still find AI a little short on *taste*. Ask a model to polish my abstract and it’ll happily make “2.5× faster” sound terrific. My favorite kind of coauthor will ruin my afternoon by circling the word *faster*.
+Sometimes I get a whiff of AI a few sentences into a paper. The English is fine. The paragraph reads smoothly. In fact, I could lift it straight out of the paper and put it into fifty others, where it would read just as smoothly.
 
-I sometimes get a whiff of AI from the first paragraph of a paper. One giveaway is that I could paste the paragraph into fifty other papers and it would read just as well. I’ve written a few of those paragraphs myself.
+With a video, there’s so much going on in every frame that I can usually find some little detail that gives it away. If we animated the picture above, maybe I’d notice on the third viewing that the rice in the bowl keeps coming back between bites.
 
-Imagine turning the illustration above into a video. I might spot an AI giveaway in the way the rice in the worker’s bowl reappears between bites. What interests me more is how long to hold the shot. Cut away too soon and you miss the unplugged cord. Linger too long and you’ve explained the joke.
+But suppose the chopsticks work perfectly and every grain of rice goes where it should. Just as the guy takes his first bite, the music swells, the camera sweeps up over the mountains, and we get a glorious aerial view of the power grid.
 
-So here’s my working test for whether something is worth learning. Suppose I could get the answer instantly, for free, for the rest of my life. What would I still need to know to notice that something was off?
+Oh, come on. I was waiting to see if he’d go back for seconds.
 
-The part I haven’t figured out is how much of the boring work I can safely skip. Writing all those forgettable introductions may be how I learned to smell one.
-
-I’d happily let the best programmer in the world write my timing script. I’d like to be there when we decide where to start the clock.
-
-P.S. An AI wrote this essay from my notes, including the bit about how good I am at spotting AI writing.
+P.S. An AI wrote this essay from my notes, so I’m curious how far you got before you could smell it.
 
 ![A researcher paddles furiously in a boat folded from his own paper as the current sweeps him and his laptop downstream.](keeping-up.png)
 
