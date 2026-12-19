@@ -177,6 +177,32 @@ body::before {
   }
 }
 
+.essay-listing {
+  margin-top: 1.5rem;
+  max-width: 70ch;
+
+  small { color: var(--tech-muted); }
+  h2 { margin: 0.3rem 0 0.6rem; }
+  p { line-height: 1.65; }
+}
+
+.essay-listing + .essay-listing {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--tech-border);
+}
+
+.page .page__inner-wrap.essay {
+  max-width: 82ch;
+  box-sizing: border-box;
+
+  .page__content img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.65rem;
+  }
+}
+
 #github-project-directory h2 {
   display: flex;
   align-items: center;

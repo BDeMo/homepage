@@ -51,6 +51,16 @@ the site concise, professional, current, and personable.
 - Keep News entries in regular weight; do not bold paper titles or venues there.
 - Do not delete historical news unless explicitly requested.
 
+## Blog
+
+- Write personal essays in natural, first-person English. Keep the author's
+  humor, concrete examples, and open questions. Make hypothetical research
+  examples clearly distinguishable from reported experimental results.
+- Each essay lives in `blog/<slug>/index.md` with its illustration next to
+  it. Use relative image paths, a dated front matter entry, `essay: true`,
+  an `essay_number`, and a short excerpt. The Blog page lists all essays and
+  the homepage shows the latest three. Keep theme sample posts out of both.
+
 ## Homepage utilities
 
 - Keep the footer RSS/Feed link hidden unless explicitly requested again.

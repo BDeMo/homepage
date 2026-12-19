@@ -1,0 +1,15 @@
+---
+layout: archive
+title: "Blog"
+permalink: /blog/
+author_profile: true
+---
+
+{% assign essays = site.pages | where: 'essay', true | sort: 'date' | reverse %}
+{% for essay in essays %}
+<article class="essay-listing">
+  <small>Essay {{ essay.essay_number }} &middot; <time datetime="{{ essay.date | date_to_xmlschema }}">{{ essay.date | date: "%B %-d, %Y" }}</time></small>
+  <h2><a href="{{ essay.url | relative_url }}">{{ essay.title | escape }}</a></h2>
+  <p>{{ essay.excerpt | escape }}</p>
+</article>
+{% endfor %}
