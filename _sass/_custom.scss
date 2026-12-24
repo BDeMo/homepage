@@ -191,6 +191,17 @@ body::before {
   border-top: 1px solid var(--tech-border);
 }
 
+.essay-views {
+  color: var(--tech-muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+
+  .fa-eye {
+    margin: 0 0.16em 0 0.3em;
+    font-size: 0.88em;
+  }
+}
+
 .page .page__inner-wrap.essay {
   max-width: 82ch;
   box-sizing: border-box;

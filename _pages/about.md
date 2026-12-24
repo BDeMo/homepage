@@ -60,17 +60,6 @@ Welcome! I am Mingjia (Samuel Jayden) Shi (石明佳). You can find my academic 
 
 </details>
 
-{% assign essays = site.pages | where: 'essay', true | sort: 'date' | reverse %}
-{% if essays.size > 0 %}
-<details class="homepage-section" open>
-<summary>✍️ Blog</summary>
-{% for essay in essays limit:3 %}
-<p><a href="{{ essay.url | relative_url }}">{{ essay.title | escape }}</a><br><small>Essay {{ essay.essay_number }} &middot; <time datetime="{{ essay.date | date_to_xmlschema }}">{{ essay.date | date: "%B %-d, %Y" }}</time></small></p>
-{% endfor %}
-{% if essays.size > 3 %}<p><a href="{{ '/blog/' | relative_url }}">All essays</a></p>{% endif %}
-</details>
-{% endif %}
-
 <details class="homepage-section" open markdown="1">
 <summary>👣 Current Career</summary>
 

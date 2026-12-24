@@ -1,4 +1,7 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
+{% if page.essay or page.url == '/blog/' %}
+  <script defer src="{{ '/assets/js/essay-views.js' | relative_url }}?v={{ site.github.build_revision }}"{% if page.essay %} data-record-view{% endif %}></script>
+{% endif %}
 
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}

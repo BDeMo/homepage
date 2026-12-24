@@ -58,8 +58,13 @@ the site concise, professional, current, and personable.
   examples clearly distinguishable from reported experimental results.
 - Each essay lives in `blog/<slug>/index.md` with its illustration next to
   it. Use relative image paths, a dated front matter entry, `essay: true`,
-  an `essay_number`, and a short excerpt. The Blog page lists all essays and
-  the homepage shows the latest three. Keep theme sample posts out of both.
+  a unique, permanent `essay_number`, and a short excerpt. Keep Blog in the
+  top navigation. List essays on the Blog page only, with no essay previews
+  on the homepage or theme sample posts in the list.
+- Show each essay’s view count beside its date on the Blog page and the essay
+  itself. The counter uses `essay_number` so renaming an essay preserves its
+  count. Only opening the live essay increments it. Keep previews and the
+  listing read-only.
 
 ## Homepage utilities
 
