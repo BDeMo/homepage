@@ -65,6 +65,10 @@ the site concise, professional, current, and personable.
   itself. The counter uses `essay_number` so renaming an essay preserves its
   count. Only opening the live essay increments it. Keep previews and the
   listing read-only.
+- Publish a bilingual essay as one entry with English as the default and a
+  中文 switch beside the title. Set `title_zh` and wrap each version in a
+  `div.essay-text` with matching `lang` and `data-version` attributes, as in
+  Essay 3. The `#zh` link opens Chinese directly. Both versions share a counter.
 
 ## Homepage utilities
 

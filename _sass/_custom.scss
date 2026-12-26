@@ -191,6 +191,59 @@ body::before {
   border-top: 1px solid var(--tech-border);
 }
 
+// Both languages share a page and a view count. Only #zh overrides English.
+.page#en,
+.essay#zh {
+  scroll-margin-top: $masthead-height + 16px;
+}
+
+.essay#zh {
+  &:not(:target) [data-version="zh"],
+  &:not(:target) .essay-language[href="#en"],
+  &:target [data-version="en"],
+  &:target .essay-language[href="#zh"] {
+    display: none;
+  }
+
+  .essay-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+
+    h1 { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+
+    @media screen and (max-width: 640px) {
+      flex-direction: column-reverse;
+      gap: 0.65rem;
+      .essay-language { align-self: flex-end; }
+    }
+  }
+
+  .essay-language {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 1em;
+    border: 1px solid rgba(125, 211, 252, 0.36);
+    border-radius: 1.5rem;
+    background-color: rgba(125, 211, 252, 0.06);
+    color: var(--tech-accent);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover, &:focus-visible {
+      background-color: rgba(125, 211, 252, 0.15);
+      border-color: var(--tech-accent);
+    }
+  }
+
+  .page__title [lang="zh-Hans"] { line-height: 1.3; letter-spacing: normal; }
+  .essay-text[lang="zh-Hans"] p { line-height: 1.95; }
+}
+
 .essay-views {
   color: var(--tech-muted);
   white-space: nowrap;
